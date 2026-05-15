@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="UFSoft.UBF.Service" elementFormDefault="qualified" targetNamespace="UFSoft.UBF.Service" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="ISVContext">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CultureName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtContext1" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtContext2" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtContext3" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OrgCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OrgID" type="xs:long" />
+      <xs:element minOccurs="0" name="Token" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserCode" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ISVContext" nillable="true" type="tns:ISVContext" />
+</xs:schema>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:ser="http://schemas.microsoft.com/2003/10/Serialization/" xmlns:tns="http://www.UFIDA.org/EntityData" elementFormDefault="qualified" targetNamespace="http://www.UFIDA.org/EntityData" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/UFSoft.UBF.PL.Engine" />
+  <xs:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:complexType name="ArrayOfUFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="UFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData" nillable="true" type="tns:UFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfUFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData" nillable="true" type="tns:ArrayOfUFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData" />
+  <xs:complexType name="UFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:UFSoft.UBF.Business.DataTransObjectBase">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="m_customer" type="xs:long" />
+          <xs:element minOccurs="0" name="m_customerCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="m_customerName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="m_date" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="m_money" type="xs:decimal" />
+          <xs:element minOccurs="0" name="m_sODocNo" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="UFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData" nillable="true" type="tns:UFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData" />
+  <xs:complexType name="UFSoft.UBF.Business.DataTransObjectBase">
+    <xs:sequence>
+      <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/UFSoft.UBF.PL.Engine" minOccurs="0" name="sysState" type="q1:ObjectState" />
+    </xs:sequence>
+    <xs:attribute ref="ser:Id" />
+    <xs:attribute ref="ser:Ref" />
+  </xs:complexType>
+  <xs:element name="UFSoft.UBF.Business.DataTransObjectBase" nillable="true" type="tns:UFSoft.UBF.Business.DataTransObjectBase" />
+  <xs:complexType name="UFIDA.U9.Cust.Demo.SaleOrderDocSV.ResultDTOData">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:UFSoft.UBF.Business.DataTransObjectBase">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="m_docNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="m_errorMessage" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="m_isSucess" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="UFIDA.U9.Cust.Demo.SaleOrderDocSV.ResultDTOData" nillable="true" type="tns:UFIDA.U9.Cust.Demo.SaleOrderDocSV.ResultDTOData" />
+</xs:schema>

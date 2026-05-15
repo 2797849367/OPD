@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="4fbb2d4f-fcdc-4bb2-8cb8-a750eb2254c6" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/U9/Services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="UFIDA.xsd" MetadataType="Schema" ID="599fbd8f-f32c-4638-8b97-b82d94cc4040" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd0" />
+    <MetadataFile FileName="UFIDA1.xsd" MetadataType="Schema" ID="49d47c4e-7e78-4f42-a54b-d115831605b3" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd4" />
+    <MetadataFile FileName="UFIDA2.xsd" MetadataType="Schema" ID="2d51e7c2-e8f0-47b8-9bd2-aa2551a9a1e6" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd2" />
+    <MetadataFile FileName="UFIDA3.xsd" MetadataType="Schema" ID="29cbaa3e-87a7-4fed-a98d-6cf0c9e0b75a" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd5" />
+    <MetadataFile FileName="CreateSaleOrderStub.wsdl" MetadataType="Wsdl" ID="e7714b18-47b1-4508-9f8b-31c1a334b7e8" SourceId="1" SourceUrl="http://localhost/U9/Services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc" />
+    <MetadataFile FileName="UFIDA.wsdl" MetadataType="Wsdl" ID="f6b81257-17dd-4981-a696-0f9d3d87a650" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="UFIDA4.xsd" MetadataType="Schema" ID="91e432d5-7c11-48e9-9e12-a9e7b3ffcd2a" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd3" />
+    <MetadataFile FileName="UFIDA5.xsd" MetadataType="Schema" ID="5225d5c2-e7a2-476d-adaf-735eb108b444" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd1" />
+    <MetadataFile FileName="UFIDA6.xsd" MetadataType="Schema" ID="bc6eee7e-415d-4ddf-a78b-17f9e7177125" SourceId="1" SourceUrl="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd6" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

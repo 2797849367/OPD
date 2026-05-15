@@ -1,0 +1,87 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50215</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E1EB9394-CA45-4F0D-95AB-3D5A09BCFDBC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>UFIDA.U9.Cust.Demo.Report.DataCommand</RootNamespace>
+    <AssemblyName>UFIDA.U9.Cust.Demo.Report.DataCommand</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <!-- foreach add ref
+ -->
+    <Reference Include="UFIDA.UBF.Report.App.Data, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFIDA.UBF.Report.App.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Business, Version=2.0.0.1, Culture=neutral, PublicKeyToken=4c12e7ef14f9c283, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.Business.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.PL, Version=2.0.0.1, Culture=neutral, PublicKeyToken=97fa0c0b873a2995, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.PL.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Report.Entity, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.Report.Entity.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Report.Base, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.Report.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Report.Interface, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.Report.Interface.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Sys.Database, Version=1.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.Sys.Database.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Util.SQLBuilder, Version=1.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.Util.SQLBuilder.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.View.Query, Version=1.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.View.Query.dll</HintPath>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Report.Filter.FilterModel, Version=1.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\UBFV60\U9.VOB.Product.UBF\UBFStudio\\Runtime\UFSoft.UBF.Report.Filter.FilterModel.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".\ReportParams\SaleOrderDSSaleOrderDCGuideInfo.xml" />
+    <Compile Include=".\DataSource\SaleOrderDS.cs" />
+    <Compile Include=".\DataSource\SaleOrderDSExtend.cs" />
+    <Compile Include=".\DataCommand\SaleOrderDC.cs" />
+    <Compile Include=".\DataCommand\SaleOrderDCExtend.cs" />
+    <Compile Include=".\PubFunction\PubFunction.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+</Project>

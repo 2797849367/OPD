@@ -1,0 +1,876 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <ProductVersion>8.0.40301</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9287D990-157F-4D55-8666-049ED3732C82}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <StartupObject>
+    </StartupObject>
+    <RootNamespace>UFIDA.U9.Cust.HanYu.WebApiSV</RootNamespace>
+    <NoStandardLibraries>false</NoStandardLibraries>
+    <AssemblyName>UFIDA.U9.Cust.HanYu.WebApiSV</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <OutputPath>.\bin\Debug\</OutputPath>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+    <IncrementalBuild>false</IncrementalBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <OutputPath>.\bin\Release\</OutputPath>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+    <DefineConstants>TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+    <IncrementalBuild>false</IncrementalBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="UFIDA.U9.AP.APBE, Version=25.5401.38195.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AP.APBE.Deploy, Version=25.5401.36993.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AP.APBP, Version=25.5401.38168.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AP.APBP.Agent, Version=25.5401.35398.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AP.APBP.Deploy, Version=25.5401.35398.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AP.APSV, Version=25.5401.37521.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AP.APSV.Agent, Version=25.5401.33910.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AP.APSV.Deploy, Version=25.5401.33910.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AP.APSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AR.ARBE, Version=25.5401.38195.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AR.ARBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AR.ARBE.Deploy, Version=25.5401.37532.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AR.ARBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AR.ARBP, Version=25.5401.38163.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AR.ARBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AR.ARBP.Agent, Version=25.5401.37706.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AR.ARBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.AR.ARBP.Deploy, Version=25.5401.37706.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.AR.ARBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Base.BaseBE, Version=25.5401.37325.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Base.BaseBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Base.BaseBE.Deploy, Version=25.5401.36521.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Base.BaseBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Base.BaseBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Base.BaseBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Base.BaseBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Base.BaseBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Base.BaseBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Base.BaseBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.FA.FABE, Version=25.5401.52117.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.FA.FABE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.FIBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.FIBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.FIBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.FIBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.FIBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.FIBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.FIBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.FIBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.FIBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.FIBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRBE, Version=25.5401.52638.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRBE.Deploy, Version=25.5401.52638.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRBP, Version=25.5401.37015.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRBP.Agent, Version=25.5401.36875.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRBP.Deploy, Version=25.5401.36875.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRSV, Version=25.5401.51533.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRSV.Agent, Version=25.5401.19024.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.HRSV.Deploy, Version=25.5401.19024.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.HRSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.MFGBE, Version=25.5401.38074.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.MFGBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.MFGBE.Deploy, Version=25.5401.35658.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.MFGBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubSV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.PubSV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.PubSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.SCMBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.SCMBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.SCMBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.SCMBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.SCMBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.SCMBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.SCMBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.SCMBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.SCMBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.CBO.SCMBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Complete.CompleteBE, Version=25.5401.53509.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Complete.CompleteBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Complete.CompleteBE.Deploy, Version=25.5401.48126.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Complete.CompleteBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Complete.CompleteBP, Version=25.5401.53511.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Complete.CompleteBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Complete.CompleteBP.Agent, Version=25.5401.53117.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Complete.CompleteBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Complete.CompleteBP.Deploy, Version=25.5401.53117.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Complete.CompleteBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.FA.FABE, Version=25.5401.53125.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.FA.FABE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.GL.GLBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.GL.GLBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.GL.GLBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.GL.GLBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.InvDocBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.InvDocBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.InvDocBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.InvDocBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.InvDocBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.InvDocBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.InvDocBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.InvDocBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.InvDocBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.InvDocBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.INVDocSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.INVDocSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.InvDocSV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.InvDocSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.InvDoc.InvDocSV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.InvDoc.InvDocSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.AP.APImportSV, Version=25.5401.15827.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.AP.APImportSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.AP.APImportSV.Agent, Version=25.5401.15827.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.AP.APImportSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.AP.APImportSV.Deploy, Version=25.5401.15827.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.AP.APImportSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.AR.ARImportSV, Version=25.5401.32176.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.AR.ARImportSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.AR.ARImportSV.Agent, Version=25.5401.15827.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.AR.ARImportSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.AR.ARImportSV.Deploy, Version=25.5401.15827.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.AR.ARImportSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.CBO.PubSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.CBO.PubSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.CBO.PubSV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.CBO.PubSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.CBO.PubSV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.CBO.PubSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Customer, Version=25.5401.14061.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Customer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Customer.Agent, Version=25.5401.14061.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Customer.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Customer.Deploy, Version=25.5401.14061.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Customer.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.FA.FAImportSV, Version=25.5401.52569.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.FA.FAImportSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.FA.FAImportSV.Agent, Version=25.5401.51356.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.FA.FAImportSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.FA.FAImportSV.Deploy, Version=25.5401.51356.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.FA.FAImportSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.GL.ISVGLImportSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.GL.ISVGLImportSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.GL.ISVGLImportSV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.GL.ISVGLImportSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.GL.ISVGLImportSV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.GL.ISVGLImportSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Item">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Item.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Item.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Item.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Item.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Item.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.LendTransISV, Version=25.5401.49992.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.LendTransISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.LendTransISV.Agent, Version=25.5401.34728.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.LendTransISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.LendTransISV.Deploy, Version=25.5401.34728.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.LendTransISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MFG.MFGSV, Version=25.5401.30538.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MFG.MFGSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MFG.MFGSV.Agent, Version=25.5401.30538.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MFG.MFGSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MFG.MFGSV.Deploy, Version=25.5401.30538.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MFG.MFGSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MiscRcvISV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MiscRcvISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MiscRcvISV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MiscRcvISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MiscRcvISV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MiscRcvISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MiscShipISV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MiscShipISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MiscShipISV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MiscShipISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MiscShipISV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MiscShipISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MO.MOSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MO.MOSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MO.MOSV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MO.MOSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MO.MOSV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MO.MOSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MobileAppsISV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MobileAppsISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MobileAppsISV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MobileAppsISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.MobileAppsISV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.MobileAppsISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.PM.PMISV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.PM.PMISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.PM.PMISV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.PM.PMISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.PM.PMISV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.PM.PMISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Project">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Project.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Project.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Project.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Project.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Project.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.SM.SDIndustryChainSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.SM.SDIndustryChainSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.SM.SDIndustryChainSV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.SM.SDIndustryChainSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.SM.SDIndustryChainSV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.SM.SDIndustryChainSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Supplier, Version=25.5401.37865.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Supplier.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Supplier.Agent, Version=25.5401.37036.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Supplier.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.Supplier.Deploy, Version=25.5401.37036.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.Supplier.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferFormISV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferFormISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferFormISV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferFormISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferFormISV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferFormISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferInISV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferInISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferInISV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferInISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferInISV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferInISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferOutISV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferOutISV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferOutISV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferOutISV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.TransferOutISV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.TransferOutISV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotSV, Version=25.5401.48158.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotSV.Agent, Version=25.5401.45460.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Lot.LotSV.Deploy, Version=25.5401.45460.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.Lot.LotSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.MO.MOBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.MO.MOBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.MO.MOBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.MO.MOBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.MO.MOBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.MO.MOBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.MO.MOBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.MO.MOBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.MO.MOBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.MO.MOBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.NM.NMBE, Version=25.5401.37685.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.NM.NMBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.NM.NMBE.Deploy, Version=25.5401.37685.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.NM.NMBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueSV.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMIssueSV.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMIssueSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMSV">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMSV.Agent, Version=25.5401.36171.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMSV.Deploy, Version=25.5401.36171.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPB.PPBBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PPB.PPBBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPB.PPBBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PPB.PPBBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRBE, Version=25.5401.52565.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRBE.Deploy, Version=25.5401.52158.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRBP, Version=25.5401.51282.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRBP.Agent, Version=25.5401.48063.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRBP.Deploy, Version=25.5401.48063.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRQryBP, Version=25.5401.29707.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRQryBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRQryBP.Agent, Version=25.5401.28344.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRQryBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRQryBP.Deploy, Version=25.5401.28344.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRQryBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRSV, Version=25.5401.53487.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRSV.Agent, Version=25.5401.32354.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRSV.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PPR.PPRSV.Deploy, Version=25.5401.32354.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.PPR.PPRSV.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PR.PRBE, Version=25.5401.37946.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PR.PRBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PR.PRBE.Deploy, Version=25.5401.37844.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PR.PRBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PR.PRBP, Version=25.5401.37955.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PR.PRBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PR.PRBP.Agent, Version=25.5401.36325.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PR.PRBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.PR.PRBP.Deploy, Version=25.5401.36325.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PR.PRBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Query.QueryCaseBP, Version=25.5401.36555.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Query.QueryCaseBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Query.QueryCaseBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Query.QueryCaseBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Query.QueryCaseBP.Deploy, Version=25.5401.30690.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Query.QueryCaseBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SCM.INV.TransferInUI.WebPart">
+      <HintPath>D:\yonyou\U9V60\Portal\UILib\UFIDA.U9.SCM.INV.TransferInUI.WebPart.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SCM.SD.ShipUI.WebPart">
+      <HintPath>D:\yonyou\U9V60\Portal\UILib\UFIDA.U9.SCM.SD.ShipUI.WebPart.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SM.SMBE">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.SM.SMBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SM.SMBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.SM.SMBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SM.SMBP">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.SM.SMBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SM.SMBP.Agent">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.SM.SMBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SM.SMBP.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.SM.SMBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SPR.SPRBE, Version=25.5401.52658.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.SPR.SPRBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SPR.SPRBE.Deploy, Version=25.5401.42583.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9V66\Portal\ApplicationServer\Libs\UFIDA.U9.SPR.SPRBE.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.UI.PDHelper">
+      <HintPath>D:\yonyou\U9V60\Portal\UBFLib\UFIDA.U9.UI.PDHelper.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Util.DataAccess">
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.Util.DataAccess.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="InterfaceSV\ApproveDoc.cs" />
+    <Compile Include="InterfaceSV\FunSV.cs" />
+    <Compile Include="InterfaceSV\QueryEntity.cs" />
+    <Compile Include="InterfaceSV\Tools.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="UFIDA.U9.Cust.HanYu.WebApiSV.target" />
+</Project>

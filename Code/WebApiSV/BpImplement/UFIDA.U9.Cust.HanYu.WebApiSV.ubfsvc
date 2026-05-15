@@ -1,0 +1,536 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <system.serviceModel>
+    <services>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateBaseSV.CreateItemMasterStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateBaseSV.ICreateItemMaster"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateBaseSV.CreateCustomerStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateBaseSV.ICreateCustomer"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateBaseSV.CreateSupplierStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateBaseSV.ICreateSupplier"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateRCVStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateRCV"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreatePurReturnStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreatePurReturn"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CteateSaleReturnStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICteateSaleReturn"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateIssueDocStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateIssueDoc"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreatRecedeIssueDocStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreatRecedeIssueDoc"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateRcvRptDocStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateRcvRptDoc"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateMOStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateMO"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateMiscShipmentStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateMiscShipment"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateMiscRcvTransStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateMiscRcvTrans"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateTransferOutStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateTransferOut"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateCompRptSrvStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateCompRptSrv"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateInvSheetForOtherStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateInvSheetForOther"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateCheckDiffStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateCheckDiff"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateImportRecBillStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateImportRecBill"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateImportPayBillStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateImportPayBill"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreatePMPOStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreatePMPO"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreatePMRCVStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreatePMRCV"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreatePMRtnStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreatePMRtn"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreatePMIssueDocStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreatePMIssueDoc"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreatePMRecedeIssueDocStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreatePMRecedeIssueDoc"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateAdjustmentStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateAdjustment"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.CreateDocSV.CreateShipStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.CreateDocSV.ICreateShip"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.TestInterfaceStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ITestInterface"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.QueryDocStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IQueryDoc"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateRcvStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateRcv"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.DocRetFromMRPStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IDocRetFromMRP"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateMiscShipStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateMiscShip"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateCompleteRptsStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateCompleteRpts"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateMiscRcvStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateMiscRcv"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateTransferInStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateTransferIn"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateTransferOutStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateTransferOut"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateItemMasterStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateItemMaster"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateGLVoucherStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateGLVoucher"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateProjectStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateProject"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateSOStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateSO"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateShipStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateShip"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateRMAStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateRMA"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateTransferFormStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateTransferForm"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateCustomerStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateCustomer"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreatePRStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreatePR"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.BatchCreateItemMasterStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IBatchCreateItemMaster"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.BatchCreateBOMMasterStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IBatchCreateBOMMaster"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateSupplierStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateSupplier"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateRecBillHeadStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateRecBillHead"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreatePayBillHeadStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreatePayBillHead"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateFOStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateFO"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.UpdateFoLineQtyStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IUpdateFoLineQty"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateLendTransStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateLendTrans"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateLendBackTransStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateLendBackTrans"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.UpdateDefineValueStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IUpdateDefineValue"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreatePersonStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreatePerson"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreatePOStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreatePO"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateASNStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateASN"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateRcvRptDocStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateRcvRptDoc"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.InterfaceSendStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IInterfaceSend"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.DispatchInterfaceSendStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IDispatchInterfaceSend"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateAPBillHeadStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateAPBillHead"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateLotMasterStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateLotMaster"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateStdWorkingHoursStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateStdWorkingHours"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateAssetCardStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateAssetCard"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateProductPackagingMainStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateProductPackagingMain"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.CreateARBillHeadStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.ICreateARBillHead"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceSV.ARBillHoldStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceSV.IARBillHold"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+ 
+    </services>
+</system.serviceModel>
+</configuration>

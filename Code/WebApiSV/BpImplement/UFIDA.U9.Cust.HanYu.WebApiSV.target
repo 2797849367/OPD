@@ -1,0 +1,768 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+	<Compile Include="UBFAssebmlyInfo.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>	
+    <None Include="UFIDA.U9.Cust.HanYu.WebApiSV.ubfsvc">
+      <Inproject>true</Inproject>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="*.svc">
+      <Inproject>true</Inproject>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+
+  </ItemGroup>
+  <ItemGroup>
+  
+	<Compile Include="CreateBaseSV\CreateItemMaster.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateBaseSV\CreateItemMasterExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateBaseSV\CreateItemMasterStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateBaseSV\CreateCustomer.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateBaseSV\CreateCustomerExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateBaseSV\CreateCustomerStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateBaseSV\CreateSupplier.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateBaseSV\CreateSupplierExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateBaseSV\CreateSupplierStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateRCV.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateRCVExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateRCVStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreatePurReturn.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreatePurReturnExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreatePurReturnStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CteateSaleReturn.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CteateSaleReturnExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CteateSaleReturnStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateIssueDoc.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateIssueDocExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateIssueDocStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreatRecedeIssueDoc.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreatRecedeIssueDocExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreatRecedeIssueDocStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateRcvRptDoc.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateRcvRptDocExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateRcvRptDocStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateMO.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateMOExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateMOStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateMiscShipment.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateMiscShipmentExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateMiscShipmentStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateMiscRcvTrans.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateMiscRcvTransExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateMiscRcvTransStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateTransferOut.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateTransferOutExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateTransferOutStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateCompRptSrv.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateCompRptSrvExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateCompRptSrvStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateInvSheetForOther.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateInvSheetForOtherExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateInvSheetForOtherStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateCheckDiff.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateCheckDiffExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateCheckDiffStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateImportRecBill.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateImportRecBillExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateImportRecBillStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateImportPayBill.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateImportPayBillExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateImportPayBillStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreatePMPO.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreatePMPOExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreatePMPOStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreatePMRCV.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreatePMRCVExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreatePMRCVStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreatePMRtn.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreatePMRtnExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreatePMRtnStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreatePMIssueDoc.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreatePMIssueDocExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreatePMIssueDocStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreatePMRecedeIssueDoc.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreatePMRecedeIssueDocExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreatePMRecedeIssueDocStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateAdjustment.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateAdjustmentExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateAdjustmentStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="CreateDocSV\CreateShip.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="CreateDocSV\CreateShipExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="CreateDocSV\CreateShipStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\TestInterface.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\TestInterfaceExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\TestInterfaceStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\QueryDoc.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\QueryDocExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\QueryDocStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateRcv.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateRcvExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateRcvStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\DocRetFromMRP.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\DocRetFromMRPExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\DocRetFromMRPStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateMiscShip.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateMiscShipExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateMiscShipStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateCompleteRpts.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateCompleteRptsExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateCompleteRptsStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateMiscRcv.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateMiscRcvExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateMiscRcvStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateTransferIn.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateTransferInExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateTransferInStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateTransferOut.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateTransferOutExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateTransferOutStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateItemMaster.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateItemMasterExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateItemMasterStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateGLVoucher.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateGLVoucherExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateGLVoucherStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateProject.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateProjectExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateProjectStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateSO.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateSOExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateSOStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateShip.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateShipExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateShipStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateRMA.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateRMAExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateRMAStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateTransferForm.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateTransferFormExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateTransferFormStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateCustomer.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateCustomerExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateCustomerStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreatePR.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreatePRExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreatePRStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\BatchCreateItemMaster.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\BatchCreateItemMasterExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\BatchCreateItemMasterStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\BatchCreateBOMMaster.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\BatchCreateBOMMasterExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\BatchCreateBOMMasterStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateSupplier.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateSupplierExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateSupplierStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateRecBillHead.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateRecBillHeadExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateRecBillHeadStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreatePayBillHead.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreatePayBillHeadExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreatePayBillHeadStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateFO.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateFOExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateFOStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\UpdateFoLineQty.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\UpdateFoLineQtyExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\UpdateFoLineQtyStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateLendTrans.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateLendTransExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateLendTransStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateLendBackTrans.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateLendBackTransExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateLendBackTransStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\UpdateDefineValue.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\UpdateDefineValueExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\UpdateDefineValueStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreatePerson.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreatePersonExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreatePersonStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreatePO.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreatePOExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreatePOStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateASN.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateASNExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateASNStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateRcvRptDoc.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateRcvRptDocExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateRcvRptDocStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\InterfaceSend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\InterfaceSendExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\InterfaceSendStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\DispatchInterfaceSend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\DispatchInterfaceSendExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\DispatchInterfaceSendStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateAPBillHead.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateAPBillHeadExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateAPBillHeadStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateLotMaster.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateLotMasterExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateLotMasterStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateStdWorkingHours.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateStdWorkingHoursExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateStdWorkingHoursStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateAssetCard.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateAssetCardExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateAssetCardStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateProductPackagingMain.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateProductPackagingMainExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateProductPackagingMainStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\CreateARBillHead.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\CreateARBillHeadExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\CreateARBillHeadStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+      
+	<Compile Include="InterfaceSV\ARBillHold.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+	<Compile Include="InterfaceSV\ARBillHoldExtend.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    <Compile Include="InterfaceSV\ARBillHoldStub.cs" >
+	    <Inproject>false</Inproject>
+    </Compile>
+    
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Deploy\UFIDA.U9.Cust.HanYu.WebApiSV.Deploy.csproj">
+      <Project>{75F2BB61-0FFD-402F-B2F9-5CAF0F818FAA}</Project>
+      <Package>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</Package>
+      <Name>UFIDA.U9.Cust.HanYu.WebApiSV.Deploy</Name>
+    </ProjectReference>
+
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="UBF.System, Version=1.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+        <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UBF.System.dll</HintPath>
+        <SpecificVersion>False</SpecificVersion>
+        <Private>False</Private>
+   </Reference>
+    <Reference Include="UFSoft.UBF.Util.Data, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Util.Data.dll</HintPath>      
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Business, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Business.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+   </Reference>
+    <Reference Include="UFSoft.UBF.PL, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.PL.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.View.Query.dll, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.View.Query.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>False</Private>
+    </Reference>
+<Reference Include="UFSoft.UBF.Service, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Service.dll</HintPath>
+       <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Execution, Version=2.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Execution.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+    </Reference> 
+    <Reference Include="UFSoft.UBF.AopFrame, Version=2.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.AopFrame.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+        <Private>False</Private>
+   </Reference> 
+  <Reference Include="UBFEngineHosting, Version=1.0.0.0, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+    <SpecificVersion>False</SpecificVersion>
+    <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UBFEngineHosting.dll</HintPath>
+    <Private>False</Private>
+  </Reference>
+
+    <Reference Include="UFIDA.UBF.Query.CommonService.App.dll">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFIDA.UBF.Query.CommonService.App.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>False</Private>
+    </Reference>
+
+
+    <Reference Include="UFSoft.UBF.Sys.ResourceBP.Agent">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Sys.ResourceBP.Agent.dll</HintPath>
+       <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DocumentationFile>.\bin\Debug\UFIDA.U9.Cust.HanYu.WebApiSV.XML</DocumentationFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="">
+    <PostBuildEvent>
+      if exist "D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\" goto copyfile
+      Md "D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\"
+      :copyfile
+      Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.Deploy.dll D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\
+      Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.Deploy.pdb D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\
+      Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.dll D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\
+      Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.pdb D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\
+      Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.xml D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\
+      Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.ubfsvc D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\
+      Copy $(TargetDir)\*.svc OutDir
+    </PostBuildEvent>
+   </PropertyGroup>
+</Project>

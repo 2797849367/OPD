@@ -1,0 +1,12 @@
+<Solution>
+  <SourceControl>
+  </SourceControl>
+  <ItemGroup>
+    <Item id="fb99b1e9-bb10-4e91-9e55-63277e22a644" include="WebApiSV\WebApiSV.ubfserproj" />
+    <Item id="67fc59c6-b728-494d-96e7-59bb71281ca2" include="HanYuUI\HanYuUI.ubfuiproj" />
+    <Item id="5f1fca42-9060-4ca7-acdc-c7b56bc8b89a" include="HanYuBP\HanYuBP.ubfserproj" />
+    <Item id="b3eb3a26-d868-4f7e-8f00-5964dafbe787" include="HanYuBE\HanYuBE.ubfmlproj" />
+    <Item id="eec53b1e-3796-48b6-94da-c1ea2f2d77c7" include="DispatchSV\DispatchSV.ubfserproj" />
+  </ItemGroup>
+  <ServiceGroupInfo id="89aded74-eeec-47f9-a4eb-a9a29add9cb8" name="UFIDA.U9.Cust.HanYu" displayName="UFIDA.U9.Cust.HanYu" description="" help="" fullPath="D:\Project\OPD\Model\UFIDA.U9.Cust.HanYu\UFIDA.U9.Cust.HanYu.ubfsln" applicationID="" />
+</Solution>

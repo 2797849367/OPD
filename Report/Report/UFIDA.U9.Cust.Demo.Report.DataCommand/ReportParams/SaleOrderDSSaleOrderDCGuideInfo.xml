@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityInfoListForSerializable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <FirstEntity>
+    <EntityName>SaleOrderDoc</EntityName>
+    <FullName>SaleOrderDoc</FullName>
+    <TypeFullName>UFIDA.U9.Cust.Demo.SaleOrderDocBE.SaleOrderDoc</TypeFullName>
+    <TypeName>SaleOrderDoc</TypeName>
+    <Alias>SaleOrderDoc</Alias>
+    <UserAlias />
+    <ClassID>75e0754a-969e-4aed-a5d1-51e58a57868d</ClassID>
+    <DisPlayName>促销订单</DisPlayName>
+    <EntityType>Entity</EntityType>
+    <AttributeID />
+    <ReferenceEntityAttribute>75e0754a-969e-4aed-a5d1-51e58a57868d</ReferenceEntityAttribute>
+    <IsFromEntity>true</IsFromEntity>
+    <ProperTyList />
+    <FieldInfoList />
+  </FirstEntity>
+  <SlnName>UFIDA.U9.Cust.Demo.Report.DataCommand</SlnName>
+  <SlnPath>E:\yonyou\U9Project\SODemo\Report\Report</SlnPath>
+  <ReportProjectName>UFIDA.U9.Cust.Demo.Report.DataCommand</ReportProjectName>
+  <ReportProjectFileFullName>E:\yonyou\U9Project\SODemo\Report\Report\UFIDA.U9.Cust.Demo.Report.DataCommand\UFIDA.U9.Cust.Demo.Report.DataCommand.csproj</ReportProjectFileFullName>
+  <TestProjectName>UFIDA.U9.Cust.Demo.Report.DataCommand.Test</TestProjectName>
+  <TestProjectFileFullName>E:\yonyou\U9Project\SODemo\Report\Report\UFIDA.U9.Cust.Demo.Report.DataCommand.Test\UFIDA.U9.Cust.Demo.Report.DataCommand.Test.csproj</TestProjectFileFullName>
+  <DataCommandName>SaleOrderDC</DataCommandName>
+  <DataSourceName>SaleOrderDS</DataSourceName>
+  <OnlyGeneratorDs>false</OnlyGeneratorDs>
+  <OnlyGeneratorCmd>false</OnlyGeneratorCmd>
+  <IsCreate>true</IsCreate>
+  <EntityInfoList>
+    <EntityInfoForSerializable>
+      <EntityName>SaleOrderDoc</EntityName>
+      <FullName>SaleOrderDoc</FullName>
+      <TypeFullName>UFIDA.U9.Cust.Demo.SaleOrderDocBE.SaleOrderDoc</TypeFullName>
+      <TypeName>SaleOrderDoc</TypeName>
+      <Alias>SaleOrderDoc</Alias>
+      <UserAlias />
+      <ClassID>75e0754a-969e-4aed-a5d1-51e58a57868d</ClassID>
+      <DisPlayName>促销订单</DisPlayName>
+      <EntityType>Entity</EntityType>
+      <AttributeID />
+      <ReferenceEntityAttribute>75e0754a-969e-4aed-a5d1-51e58a57868d</ReferenceEntityAttribute>
+      <IsFromEntity>true</IsFromEntity>
+      <ProperTyList />
+      <FieldInfoList>
+        <FieldInfo>
+          <IsOrderEnabled>false</IsOrderEnabled>
+          <IsSelectEnabled>true</IsSelectEnabled>
+          <IsColumnGroup>false</IsColumnGroup>
+          <IsRowGroup>false</IsRowGroup>
+          <FieldClassID>3d174255-fd12-47f7-8844-3b5e4fae9e8c</FieldClassID>
+          <OwnerEntityName>SaleOrderDoc</OwnerEntityName>
+          <Name>DocNo</Name>
+          <AliasName>SaleOrderDoc_DocNo</AliasName>
+          <DisplayName>单号</DisplayName>
+          <ClassType>0</ClassType>
+          <TypeName>String</TypeName>
+          <FullName>System.String</FullName>
+          <IsParam>false</IsParam>
+          <IsDefaultColumn>false</IsDefaultColumn>
+          <UserCanSelect>true</UserCanSelect>
+          <OwnerEntityInfo />
+          <DefaultLabel />
+          <AttributeID>d3edefd2-2a24-46d6-8778-ff4a4e5f4537</AttributeID>
+          <OrderIndex>0</OrderIndex>
+          <UserAliasName />
+          <Length>50</Length>
+        </FieldInfo>
+      </FieldInfoList>
+    </EntityInfoForSerializable>
+  </EntityInfoList>
+  <ControlParams />
+</EntityInfoListForSerializable>

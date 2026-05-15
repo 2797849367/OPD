@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project id="3f5a1517-1538-4674-9ed3-bc3f5655609c" name="HanYuBE" displayName="HanYuBE" description="" help="" type="BE" assemblyName="UFIDA.U9.Cust.HanYu.HanYuBE" mapProject=".\..\HanYuBE_DB\HanYuBE_DB.ubfdbproj" resourceName="" projectVersion="Normal">
+  <SourceControl />
+  <ItemGroup>
+    <Item id="0ca1ab8a-f5fc-46c6-86d2-74e95ae4934f" name="InterfaceLogBE.ubfbe" displayName="InterfaceLogBE.ubfbe" description="" help="" include="InterfaceLogBE.ubfbe" type="BE" />
+  </ItemGroup>
+</Project>

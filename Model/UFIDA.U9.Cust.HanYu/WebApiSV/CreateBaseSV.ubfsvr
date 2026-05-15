@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Component id="a07d87f5-0789-4bb9-8a76-0125685de42f" name="CreateBaseSV" displayName="CreateBaseSV" description="" help="" type="SV" assemblyName="UFIDA.U9.Cust.HanYu.WebApiSV">
+  <Namespace id="9b73287e-9e1c-4aea-8e9f-8c4f472a9008" name="UFIDA.U9.Cust.HanYu.CreateBaseSV" displayName="UFIDA.U9.Cust.HanYu.CreateBaseSV" description="" help="">
+    <Operation id="965fbff7-1d5e-4099-a13b-be817f8a6bb3" name="CreateItemMaster" displayName="创建料品档案" description="" help="" mD_ParentClass_ID="" isFactEntity="False" returnTypeID="d7c6031e-d3fe-41aa-a397-5edd86c10cae" isService="True" isDefault="False" isEntityKey="False" transactionType="0" isAuthorization="True" isISV="False">
+      <Groups>
+        <Group id="7ba9807f-e20b-44c5-b1a3-1ed79f59cfb4" name="Misc" displayName="Misc" description="" help="" />
+      </Groups>
+      <Attributes>
+        <Attribute id="ab68bb89-bfcf-4b79-8a8a-86be0eb7ec19" name="Type" displayName="类型" description="" help="创建料品档案.Misc.类型" dataTypeID="3d174255-fd12-47f7-8844-3b5e4fae9e8c" isKey="False" defaultValue="" length="50" precise="5" scale="0" isNullable="True" isReadOnly="False" isHide="False" isCalculation="False" valueExpression="" maxValue="" minValue="" sequence="0" isDefaultDimensionAttribute="False" isDefaultMeasureAttribute="False" isGlobalization="False" idGenerator="" groupName="Misc" isEntityKey="False" isEntityData="True" isSystem="False" isBusinessKey="False" isSyncDictionary="False" dictionaryKey="" isExtendCode="False" isQuery="True" isForAsso="True" isModifyControl="False" isDynamic="False" isImpressible="False" isInCache="False" isKeySerializable="False" isColumnDefine="True" isFilterDefine="True" isSortDefine="True" isDefaultColumn="True" forOBAImport="False" />
+      </Attributes>
+      <Implements>
+        <Operation id="854bdd20-3739-43a8-8478-d0b51c0f0f9d" name="Impement" displayName="实现" description="" help="" mD_ParentClass_ID="" isFactEntity="False" returnTypeID="d7c6031e-d3fe-41aa-a397-5edd86c10cae" isService="False" isDefault="True" isEntityKey="False" transactionType="2" isAuthorization="True" isISV="False" />
+      </Implements>
+    </Operation>
+    <Operation id="8854811f-8259-4db5-b081-41a1f6b26a1b" name="CreateCustomer" displayName="创建客户档案" description="" help="" mD_ParentClass_ID="" isFactEntity="False" returnTypeID="d7c6031e-d3fe-41aa-a397-5edd86c10cae" isService="True" isDefault="False" isEntityKey="False" transactionType="0" isAuthorization="True" isISV="False">
+      <Groups>
+        <Group id="5bcefc93-0bca-46a4-8e13-a79755fa7a76" name="Misc" displayName="Misc" description="" help="" />
+      </Groups>
+      <Attributes>
+        <Attribute id="a7624e2c-2dfb-4386-b8c4-4ffc042c724c" name="Type" displayName="类型" description="" help="创建客户档案.Misc.类型" dataTypeID="3d174255-fd12-47f7-8844-3b5e4fae9e8c" isKey="False" defaultValue="" length="50" precise="5" scale="0" isNullable="True" isReadOnly="False" isHide="False" isCalculation="False" valueExpression="" maxValue="" minValue="" sequence="0" isDefaultDimensionAttribute="False" isDefaultMeasureAttribute="False" isGlobalization="False" idGenerator="" groupName="Misc" isEntityKey="False" isEntityData="True" isSystem="False" isBusinessKey="False" isSyncDictionary="False" dictionaryKey="" isExtendCode="False" isQuery="True" isForAsso="True" isModifyControl="False" isDynamic="False" isImpressible="False" isInCache="False" isKeySerializable="False" isColumnDefine="True" isFilterDefine="True" isSortDefine="True" isDefaultColumn="True" forOBAImport="False" />
+      </Attributes>
+      <Implements>
+        <Operation id="bb4fbfdf-e08a-4bdf-be43-c4d37f1eb31a" name="Impement" displayName="实现" description="" help="" mD_ParentClass_ID="" isFactEntity="False" returnTypeID="d7c6031e-d3fe-41aa-a397-5edd86c10cae" isService="False" isDefault="True" isEntityKey="False" transactionType="2" isAuthorization="True" isISV="False" />
+      </Implements>
+    </Operation>
+    <Operation id="59bbe3a8-00b3-4546-afa4-4210675496b9" name="CreateSupplier" displayName="创建供应商档案" description="" help="" mD_ParentClass_ID="" isFactEntity="False" returnTypeID="d7c6031e-d3fe-41aa-a397-5edd86c10cae" isService="True" isDefault="False" isEntityKey="False" transactionType="0" isAuthorization="True" isISV="False">
+      <Groups>
+        <Group id="f8399a67-7faf-423e-8467-b8c6a5060fa4" name="Misc" displayName="Misc" description="" help="" />
+      </Groups>
+      <Attributes>
+        <Attribute id="09af03d6-dd4f-487e-b351-d2e09b0fc53a" name="Type" displayName="属性" description="" help="创建供应商档案.Misc.属性" dataTypeID="3d174255-fd12-47f7-8844-3b5e4fae9e8c" isKey="False" defaultValue="" length="50" precise="5" scale="0" isNullable="True" isReadOnly="False" isHide="False" isCalculation="False" valueExpression="" maxValue="" minValue="" sequence="0" isDefaultDimensionAttribute="False" isDefaultMeasureAttribute="False" isGlobalization="False" idGenerator="" groupName="Misc" isEntityKey="False" isEntityData="True" isSystem="False" isBusinessKey="False" isSyncDictionary="False" dictionaryKey="" isExtendCode="False" isQuery="True" isForAsso="True" isModifyControl="False" isDynamic="False" isImpressible="False" isInCache="False" isKeySerializable="False" isColumnDefine="True" isFilterDefine="True" isSortDefine="True" isDefaultColumn="True" forOBAImport="False" />
+      </Attributes>
+      <Implements>
+        <Operation id="63563a97-306c-42dc-b0f9-932abb0a3e4d" name="Impement" displayName="实现" description="" help="" mD_ParentClass_ID="" isFactEntity="False" returnTypeID="d7c6031e-d3fe-41aa-a397-5edd86c10cae" isService="False" isDefault="True" isEntityKey="False" transactionType="2" isAuthorization="True" isISV="False" />
+      </Implements>
+    </Operation>
+    <Diagram id="885b1128-d482-43dd-abba-5ece6cc9b438" name="CreateBaseSV" displayName="CreateBaseSV">
+      <Class Editable="True" ID="c7ee93c3-59dc-4c2d-9509-799384675cb0" Type="Service" ADID="965fbff7-1d5e-4099-a13b-be817f8a6bb3">
+        <Location X="75" Y="29" />
+        <Size width="120" height="58" />
+      </Class>
+      <Class Editable="True" ID="cc802be1-c68e-4271-88bb-0a42adf3a221" Type="Service" ADID="8854811f-8259-4db5-b081-41a1f6b26a1b">
+        <Location X="73" Y="114" />
+        <Size width="120" height="58" />
+      </Class>
+      <Class Editable="True" ID="31257190-85ee-4454-84fb-c08597ac8288" Type="Service" ADID="59bbe3a8-00b3-4546-afa4-4210675496b9">
+        <Location X="75" Y="203" />
+        <Size width="120" height="58" />
+      </Class>
+    </Diagram>
+  </Namespace>
+</Component>

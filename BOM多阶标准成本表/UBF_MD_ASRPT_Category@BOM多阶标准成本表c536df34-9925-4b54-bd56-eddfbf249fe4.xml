@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UBF_MD_ASRPT_Categorys Type="Report">
+  <UBF_MD_ASRPT_Category>
+    <ID>c536df34-9925-4b54-bd56-eddfbf249fe4</ID>
+    <cName>BOM多阶标准成本表</cName>
+    <cDescription>BOM多阶标准成本表</cDescription>
+    <uParent>0e53250d-7837-479d-a22f-8bcbe1c3d6cb</uParent>
+    <iType>1</iType>
+    <iLevel>1</iLevel>
+    <iVisible>1</iVisible>
+    <cCreateBy>admin_管理员</cCreateBy>
+    <dCreateDate>2022-08-11 20:36:38</dCreateDate>
+    <dModifyDate>2022-08-11 20:36:38</dModifyDate>
+    <IsExportPoint>True</IsExportPoint>
+    <tPropertys>
+    </tPropertys>
+    <cformID>
+    </cformID>
+    <BEKEY>
+    </BEKEY>
+    <iUserDefine>1</iUserDefine>
+    <mDefaultTemplate>0</mDefaultTemplate>
+    <mIndividuation>
+    </mIndividuation>
+  </UBF_MD_ASRPT_Category>
+  <UBF_MD_ASRPT_Category>
+    <ID>0e53250d-7837-479d-a22f-8bcbe1c3d6cb</ID>
+    <cName>HYBOM</cName>
+    <cDescription>YTBOM</cDescription>
+    <uParent>
+    </uParent>
+    <iType>0</iType>
+    <iLevel>0</iLevel>
+    <iVisible>1</iVisible>
+    <cCreateBy>李康华</cCreateBy>
+    <dCreateDate>2019-04-18 20:14:17</dCreateDate>
+    <dModifyDate>2022-07-26 20:12:46</dModifyDate>
+    <IsExportPoint>False</IsExportPoint>
+    <tPropertys>
+    </tPropertys>
+    <cformID>
+    </cformID>
+    <BEKEY>
+    </BEKEY>
+    <iUserDefine>1</iUserDefine>
+    <mDefaultTemplate>
+    </mDefaultTemplate>
+    <mIndividuation>
+    </mIndividuation>
+  </UBF_MD_ASRPT_Category>
+</UBF_MD_ASRPT_Categorys>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DiscoveryClientResultsFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Results>
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd0" filename="UFIDA.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd4" filename="UFIDA0.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd2" filename="UFIDA1.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd5" filename="UFIDA2.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.ContractReference" url="http://localhost/U9/Services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc" filename="CreateSaleOrderStub.wsdl" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.ContractReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?wsdl=wsdl0" filename="UFIDA.wsdl" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd3" filename="UFIDA3.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd1" filename="UFIDA4.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd6" filename="UFIDA5.xsd" />
+  </Results>
+</DiscoveryClientResultsFile>

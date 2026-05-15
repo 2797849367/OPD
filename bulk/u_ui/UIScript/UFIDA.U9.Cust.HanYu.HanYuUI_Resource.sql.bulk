@@ -1,0 +1,68 @@
+{9CC14AC0-AD29-47f6-8711-C5047938016E}
+BaseFile|1
+UBF_RES_ResourceValue|6|68
+LanguageName, ResourceName, Status, Description, DisplayName, Type, Help, ComponentID, ParentHelpResourceName, ResourceID, ParentResourceName
+
+zh-CN	4504846a-e40c-4357-a504-28dc4f4b2f8b	T		O:\Project\HanYu\Model\UFIDA.U9.Cust.HanYu\HanYuUI\ItemCodeStructureUIModel	UimComponent		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		46517212-73fd-4367-a1f6-475c67058670	
+zh-CN	ec9771a0-3e0e-4b43-bc80-3faf28587f0c	T		Misc	UimGroup		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		7ec24371-c546-486e-8913-338a4836deba	
+zh-CN	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	T		料号结构表	UimUIViewInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		fc4c625f-8d5a-4652-be96-11b319c31ae3	
+zh-CN	5b61601d-041f-44a6-82df-7988edc96b78	T		Key	UimUIViewInfoGroup		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		41228667-6687-422d-89d6-ba52e22b05d5	
+zh-CN	0c2769d2-509f-4e39-8777-60fe7f842b3a	T		Sys	UimUIViewInfoGroup		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		e21857aa-cc1f-420c-be29-159cea0cca6d	
+zh-CN	c60d50fe-c24d-4354-a190-87b306cd684a	T		Misc	UimUIViewInfoGroup		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		48caa968-92c9-4cb9-a063-ecf993062ebd	
+zh-CN	b856d853-04af-46e1-becf-e454b26ee1d8	F	ID	ID	UimUIViewInfoUIFieldInfo	Key.ID	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	5b61601d-041f-44a6-82df-7988edc96b78.b856d853-04af-46e1-becf-e454b26ee1d8	7aa21e2e-aef9-4b89-ae18-3abb6979e9c8	
+zh-CN	cc0be008-7898-42b6-adfd-dc13502b2a4f	F	CreatedOn	CreatedOn	UimUIViewInfoUIFieldInfo	Sys.CreatedOn	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	0c2769d2-509f-4e39-8777-60fe7f842b3a.cc0be008-7898-42b6-adfd-dc13502b2a4f	a12e0df2-9e86-47f5-8ec6-831f54f77e52	
+zh-CN	5c756106-d24f-44ee-8e81-08688aee3289	F	CreatedBy	CreatedBy	UimUIViewInfoUIFieldInfo	Sys.CreatedBy	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	0c2769d2-509f-4e39-8777-60fe7f842b3a.5c756106-d24f-44ee-8e81-08688aee3289	5a631522-6c76-4ac7-bde4-116a694f51b2	
+zh-CN	d101468d-a670-444d-ba78-ceaaa248e533	F	ModifiedOn	ModifiedOn	UimUIViewInfoUIFieldInfo	Sys.ModifiedOn	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	0c2769d2-509f-4e39-8777-60fe7f842b3a.d101468d-a670-444d-ba78-ceaaa248e533	cc3ce8b0-5073-4f7c-9400-f3968e7a2d7b	
+zh-CN	020d9223-ab24-4433-aba3-868aa5fa8709	F	ModifiedBy	ModifiedBy	UimUIViewInfoUIFieldInfo	Sys.ModifiedBy	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	0c2769d2-509f-4e39-8777-60fe7f842b3a.020d9223-ab24-4433-aba3-868aa5fa8709	f37399f0-d779-4d68-b2a6-26dbc7c9dadd	
+zh-CN	e9f09def-2e9f-4434-9a8b-e419d47b3f35	F	大分类值集编号	大分类值集编号	UimUIViewInfoUIFieldInfo	Misc.大分类值集编号	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.e9f09def-2e9f-4434-9a8b-e419d47b3f35	ae73e776-8610-41a6-82b0-536c1fcf990d	
+zh-CN	de2c8908-3b4d-4c80-b740-1998ae5cbc55	F	料品大分类	料品大分类	UimUIViewInfoUIFieldInfo	Misc.料品大分类	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.de2c8908-3b4d-4c80-b740-1998ae5cbc55	17a61c26-a961-499f-ad02-6c4a04ab911e	
+zh-CN	3e846479-d29f-441d-bac5-749b637db920	F	料品大分类编号	料品大分类编号	UimUIViewInfoUIFieldInfo	Misc.料品大分类编号	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.3e846479-d29f-441d-bac5-749b637db920	f2cdb7a9-97d9-4d5c-8207-e472d5307527	
+zh-CN	d3b7d4e7-86df-4222-8102-97191fff609c	F	料品大分类名称	料品大分类名称	UimUIViewInfoUIFieldInfo	Misc.料品大分类名称	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.d3b7d4e7-86df-4222-8102-97191fff609c	03609dad-a277-47cf-88e9-888a75ed8cb7	
+zh-CN	9441840f-6d0b-42cc-9429-b2165d34bf05	F	中分类值集编号	中分类值集编号	UimUIViewInfoUIFieldInfo	Misc.中分类值集编号	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.9441840f-6d0b-42cc-9429-b2165d34bf05	9d408d82-0a9c-4268-b0aa-2621c537654b	
+zh-CN	368c60bb-a239-4081-acb5-7a843142072a	F	料品中分类	料品中分类	UimUIViewInfoUIFieldInfo	Misc.料品中分类	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.368c60bb-a239-4081-acb5-7a843142072a	ec74b632-73c3-454c-9fe7-7033ff392dbe	
+zh-CN	647fdb70-14b6-405a-9596-116a2a0e454c	F	料品中分类编号	料品中分类编号	UimUIViewInfoUIFieldInfo	Misc.料品中分类编号	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.647fdb70-14b6-405a-9596-116a2a0e454c	fb59ca33-309b-4f69-af3d-c99016eb731d	
+zh-CN	6a88e540-cf7c-45d8-abc3-3063d6e32a0d	F	料品中分类名称	料品中分类名称	UimUIViewInfoUIFieldInfo	Misc.料品中分类名称	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.6a88e540-cf7c-45d8-abc3-3063d6e32a0d	594deafb-6d8c-4f5c-8c58-36a2fd52baa3	
+zh-CN	95678d65-2ac9-45a6-9d40-1c30753b970b	F	小分类值集编号	小分类值集编号	UimUIViewInfoUIFieldInfo	Misc.小分类值集编号	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.95678d65-2ac9-45a6-9d40-1c30753b970b	dacc5e78-9695-4f57-b26e-6cea3ccc09d6	
+zh-CN	1cc49841-74f2-490a-ada4-b1090fa36de9	F	料品小分类	料品小分类	UimUIViewInfoUIFieldInfo	Misc.料品小分类	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.1cc49841-74f2-490a-ada4-b1090fa36de9	099e91be-03ac-433e-9f9b-aeba67e00355	
+zh-CN	fafd8a3e-c364-42a9-9f13-2d332a75f938	F	料品小分类编号	料品小分类编号	UimUIViewInfoUIFieldInfo	Misc.料品小分类编号	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.fafd8a3e-c364-42a9-9f13-2d332a75f938	bc5b03cf-28c1-4ee3-87b3-67fb6a5aa4ac	
+zh-CN	63cb16d8-26b5-4c14-be73-df9149a7b893	F	料品小分类名称	料品小分类名称	UimUIViewInfoUIFieldInfo	Misc.料品小分类名称	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.63cb16d8-26b5-4c14-be73-df9149a7b893	6e50d0ac-61c3-4c77-837c-a11e2bcdaec8	
+zh-CN	024f954d-baef-45a3-a82f-b259e9fd835d	F	流水码	流水码	UimUIViewInfoUIFieldInfo	Misc.流水码	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	c60d50fe-c24d-4354-a190-87b306cd684a.024f954d-baef-45a3-a82f-b259e9fd835d	f320c76c-d01b-4864-a7d4-12ea14210d3a	
+zh-CN	865fcd8d-0dfa-408a-b41b-807e61efa956	T	保存	保存	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		838c5852-2d21-46dc-ae83-dbcca865c3f3	8288c5a3-3b19-48d3-b139-f7018d2782ee
+zh-CN	2716063a-0b21-453d-af00-55191bb194b7	T	放弃	放弃	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		61ece537-2f39-4d23-8227-794daf9376cd	f35cb480-9e8f-4689-aaac-3e9fc9a0c65e
+zh-CN	a6f46966-5220-46ac-a394-a2ec82092f66	T	新增	新增	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		cfe0fe20-870e-4f3d-89cb-4a480faef3df	19478b02-d2a9-4d7e-b7af-00070c61ff2d
+zh-CN	9e3ee031-e950-4ef8-b976-7adc58e6a4e8	T	删除	删除	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		057d4e2a-89cb-494c-9729-09d11ad6f821	0467218f-229b-4954-b2d4-3c5976467f76
+zh-CN	a008edc0-b6a5-467d-ab38-dc3f564f31b5	T	复制	复制	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		8c6b6405-673b-4618-8ef9-fe1920f4b9e8	be9f8d20-e484-464b-9818-a2c1b599b967
+zh-CN	4e7365d3-d368-48fb-a5e1-4e825b8131f7	T	提交	提交	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		ada60630-fda1-4684-910d-48196c5b021c	c42c0f21-2fd7-49b2-ac54-62f811747b18
+zh-CN	6b1a00fe-2cfa-4216-8d83-54f86ba590af	T	审核	审核	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		0d808f1d-7f9f-40df-a801-6dc1c3070c01	eb678a04-c7e1-44f1-b175-8f90f9903862
+zh-CN	36fe8fd3-54bc-4e52-94b4-0c2c6bcf3df4	T	查找	查找	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		b0f439fc-2b45-4aac-8857-9fdebb828031	27621430-7bc7-4c0e-979e-f0108439d13e
+zh-CN	66892ecc-9eba-4613-8faf-bec2409ae517	T	列表	列表	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		d2771cbe-055e-4d15-a9df-1520ee3e126d	c639596b-5a8c-4fc1-88bb-a3d670cda992
+zh-CN	511d278d-39fc-4d75-8186-9e2f8714c46a	T	首页	首页	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		784039ee-c90e-4b32-b6c5-d340eb8afd9d	f229e163-fcd1-4f6a-a645-df86c0efd8ec
+zh-CN	a26780bf-49cc-49da-9d0f-3af10dc1985c	T	上页	上页	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		bb52182b-d4a5-4be4-b01f-a5a60544fe26	5ed368d8-7616-4696-b671-3f1c895f3b43
+zh-CN	67bae284-968e-4ec3-abb5-389d83affe56	T	下页	下页	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		338dc6fd-c5f6-46e7-9ae4-9693f1fdf955	36afec41-957c-493a-97a4-eddb136af5b4
+zh-CN	8da7d248-0768-4616-b0df-383416e9fa5d	T	末页	末页	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		bb73dbec-96cf-471e-a33a-a7c60aff39d9	dc4a37d1-35de-4016-81dd-582aef3cdeb0
+zh-CN	df969e66-6c3a-4b16-b5f6-4650b617336d	T	附件	附件	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		69f6a865-3948-445b-ba8c-780e973864f5	92ccef79-ad54-438c-a16e-20a4fd407b97
+zh-CN	860159cb-51b7-414e-a4ee-4dbfc357b5d4	T	流程	流程	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		a96913ae-6938-4f1e-ae6a-306356b2648e	e222698c-ae3c-470a-8053-1b69905c510a
+zh-CN	b1ba64c1-4f80-49fc-8ea1-31200407f85c	T	输出	输出	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		7f136af0-44d5-45be-acc1-3eb7440713c3	688fd549-5a92-49cc-8072-6d5377f6409a
+zh-CN	1924b7be-4a22-4e28-875a-bd9c5d824671	T	打印	打印	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		fcc301aa-9d61-44d1-8895-b14368258ab2	27b5c615-cde5-458c-be74-833317249568
+zh-CN	e142b85c-f6a3-4838-b716-b00ab0652c75	T	确定	确定	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		9a4d8824-113c-4fb4-a636-0496358fb271	626ebf9b-f65a-4dd5-8f32-96f84919878c
+zh-CN	f0b9f0b5-4966-4da3-bde5-3ba3cee9a7cc	T	取消	取消	UimUIActionInfo		a5ed909d-da1c-49b6-90bb-fd9d48392c8b		227d9a29-9ffe-4fe6-bc08-b736f85bf394	020a5365-8f12-4970-b8df-17ce3ae60a68
+zh-CN	c53d073c-5d92-492f-a973-65f6f7e2c77b	F		料号结构	UiFormTitle		c53d073c-5d92-492f-a973-65f6f7e2c77b		d4e93c83-f105-4aee-b0ed-b562e56f7d3a	
+zh-CN	b0284cfe-cd22-4d0e-9892-2f7f040904d5	F		值集值定义	RefComponent		b0284cfe-cd22-4d0e-9892-2f7f040904d5		89361638-ec36-4392-87c6-1d05df06ced7	
+zh-CN	528498af-fdef-4c50-8fe3-5007d6356e23	T		ID	RefReferenceRefField		b0284cfe-cd22-4d0e-9892-2f7f040904d5		b2d8c403-1234-4f25-949d-d417d33e762c	785440e7-6407-42c3-aec7-6346e5056b4d
+zh-CN	6b1d1ff7-7cac-4b46-8f33-c3d2589c0355	T		编码	RefReferenceRefField		b0284cfe-cd22-4d0e-9892-2f7f040904d5		656e7e9a-758d-4f91-9028-e51ec5321bdd	57db53df-c89f-4e80-9b30-36caf19126bc
+zh-CN	52226f3f-09ed-4061-a709-8c31c47d421a	T		名称	RefReferenceRefField		b0284cfe-cd22-4d0e-9892-2f7f040904d5		1924cf31-cc1e-4976-bf0a-dd938eb57fb0	d570fea0-4b2d-41b9-8ec7-452f4c0bc799
+zh-CN	aa0ecc68-d209-4b49-b51d-21a1fe82c109	T		简称	RefReferenceRefField		b0284cfe-cd22-4d0e-9892-2f7f040904d5		97c46031-1612-483b-8575-0691f25efc6b	d814d07d-0f8b-4403-bb04-60d558e4ee32
+zh-CN	51805401-4d7d-4a21-8a37-6def469aeae8	T		描述	RefReferenceRefField		b0284cfe-cd22-4d0e-9892-2f7f040904d5		5790615b-eead-42f2-b247-e2442dfa9edf	ce05681d-aa83-4118-ae00-30f2e8915781
+zh-CN	bf8005ab-e125-4cfa-8c76-e5574d621a99	F		值集值定义	RefComponent		bf8005ab-e125-4cfa-8c76-e5574d621a99		53aa2295-26ea-454b-ba7b-743a8a20429e	
+zh-CN	f90f077f-16fb-4b2c-b0c2-81be41039180	T		ID	RefReferenceRefField		bf8005ab-e125-4cfa-8c76-e5574d621a99		8cfc7939-5d29-4c04-b002-b2bbb6eb4800	785440e7-6407-42c3-aec7-6346e5056b4d
+zh-CN	83544268-6229-4dd6-8035-757bd9661061	T		编码	RefReferenceRefField		bf8005ab-e125-4cfa-8c76-e5574d621a99		ea31c283-70f4-4511-af07-491cff2dab4c	57db53df-c89f-4e80-9b30-36caf19126bc
+zh-CN	9bb17cb6-53be-4c06-9a6b-7923f8e60104	T		名称	RefReferenceRefField		bf8005ab-e125-4cfa-8c76-e5574d621a99		45f7a0a6-9c78-4239-beb3-d1750e909967	d570fea0-4b2d-41b9-8ec7-452f4c0bc799
+zh-CN	6f156973-5722-4f7a-b87b-005281c7741a	T		简称	RefReferenceRefField		bf8005ab-e125-4cfa-8c76-e5574d621a99		7104ba30-acfb-4adf-918a-b7adacef0825	d814d07d-0f8b-4403-bb04-60d558e4ee32
+zh-CN	d0174115-2f2f-422d-afaa-bce7bce13436	T		描述	RefReferenceRefField		bf8005ab-e125-4cfa-8c76-e5574d621a99		e9117c87-9dbf-4fbf-a568-236f6fc95eae	ce05681d-aa83-4118-ae00-30f2e8915781
+zh-CN	3ead7010-dedc-43f9-b2f5-56f1c580417b	F		值集值定义	RefComponent		3ead7010-dedc-43f9-b2f5-56f1c580417b		0af8d426-c373-43be-ae49-8613040b9377	
+zh-CN	27703bf6-5236-4a32-b6f5-a23d439ef196	T		ID	RefReferenceRefField		3ead7010-dedc-43f9-b2f5-56f1c580417b		333f9f1d-c936-4190-b338-f130cdcec70e	785440e7-6407-42c3-aec7-6346e5056b4d
+zh-CN	87a78232-f36f-4ed6-8241-4215394afdcd	T		编码	RefReferenceRefField		3ead7010-dedc-43f9-b2f5-56f1c580417b		b7df0fb0-5676-41ad-a4e3-d4cfab741809	57db53df-c89f-4e80-9b30-36caf19126bc
+zh-CN	c5587479-63d1-4a36-bd2d-42ae11ffe0f0	T		名称	RefReferenceRefField		3ead7010-dedc-43f9-b2f5-56f1c580417b		d1465626-7aaf-4a56-a3e5-28d74b574057	d570fea0-4b2d-41b9-8ec7-452f4c0bc799
+zh-CN	92fee0b4-94f0-42c0-a21a-f7086717c5ab	T		简称	RefReferenceRefField		3ead7010-dedc-43f9-b2f5-56f1c580417b		45388bc2-b5a8-49ee-a493-6cb73d4b5f77	d814d07d-0f8b-4403-bb04-60d558e4ee32
+zh-CN	fe5ea8ed-c291-4672-9b0b-ffaacc0e0aaf	T		描述	RefReferenceRefField		3ead7010-dedc-43f9-b2f5-56f1c580417b		db14bc52-b096-4925-883d-e05296abdf79	ce05681d-aa83-4118-ae00-30f2e8915781
+zh-CN	93fb44eb-e24e-4894-bd91-9d8604ae4171	T		O:\Project\HanYu\Model\UFIDA.U9.Cust.HanYu\HanYuUI\InterfaceLogUIModel	UimComponent		b715d88d-635e-459d-9d40-df4f59d7f18a		1bd200e5-0b42-4123-994b-56354e561504	

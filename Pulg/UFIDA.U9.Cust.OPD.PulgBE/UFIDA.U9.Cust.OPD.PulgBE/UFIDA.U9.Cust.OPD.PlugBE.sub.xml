@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pub-sub> 
+  <!--客户-->
+  <subcription event="UFIDA.U9.CBO.SCM.Customer.Customer.Inserted">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.CustomerInsertedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.CBO.SCM.Customer.Customer.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.CustomerUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--供应商-->
+  <subcription event="UFIDA.U9.CBO.SCM.Supplier.Supplier.Inserted">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SupplierInsertedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.CBO.SCM.Supplier.Supplier.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SupplierUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--入库单Updated-->
+  <subcription event="UFIDA.U9.Complete.RCVRpt.RcvRptDoc.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.RcvRptDocUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--料品分类-->
+  <subcription event="UFIDA.U9.CBO.SCM.Item.ItemCategory.Inserted">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.ItemCategoryInsertedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.CBO.SCM.Item.ItemCategory.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.ItemCategoryUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--存储地点-->
+  <subcription event="UFIDA.U9.CBO.SCM.Warehouse.Warehouse.Inserted">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.WarehouseInsertedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.CBO.SCM.Warehouse.Warehouse.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.WarehouseUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--库存异动明细
+  <subcription event="UFIDA.U9.InvTrans.Trans.Trans.Inserted">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.TransInsertedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>--> 
+  <!--BOM子项默认值-->
+  <subcription event="UFIDA.U9.CBO.MFG.BOM.BOMComponent.SetDefaltValue">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.BOMComponentSetDefaltValueExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--料品更默认值-->
+  <subcription event="UFIDA.U9.CBO.SCM.Item.ItemMaster.SetDefaultValue">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.ItemMasterSetDefaltValueExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--料品-->
+  <subcription event="UFIDA.U9.CBO.SCM.Item.ItemMaster.Inserted">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.ItemMasterInsertedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.CBO.SCM.Item.ItemMaster.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.ItemMasterUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.CBO.SCM.Item.ItemMaster.Deleting">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.ItemMasterDeletingExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--生产订单 Inserting-->
+  <subcription event="UFIDA.U9.MO.MO.MO.Inserting">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.MOInsertingExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--生产订单 Updating-->
+  <subcription event="UFIDA.U9.MO.MO.MO.Updating">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.MOUpdatingExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--生产订单 Updated-->
+  <subcription event="UFIDA.U9.MO.MO.MO.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.MOUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--工程变更单行
+  <subcription event="UFIDA.U9.ECN.ECN.ECNItemDetail.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.ECNItemDetailUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>-->
+  <!--BOM母项-->
+  <subcription event="UFIDA.U9.CBO.MFG.BOM.BOMMaster.Inserted">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.BOMMasterInsertedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.CBO.MFG.BOM.BOMMaster.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.BOMMasterUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+
+  <!--销售订单-->
+  <subcription event="UFIDA.U9.SM.SO.SO.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SOUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--销售订单-->
+  <subcription event="UFIDA.U9.SM.SO.SO.SetDefaultValue">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SOSetDefaltValueExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--销售订单行-->
+  <subcription event="UFIDA.U9.SM.SO.SOLine.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SOLineUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--销售调价单-->
+  <subcription event="UFIDA.U9.SPR.SalePriceAdjustment.SalePriceAdjustment.SetDefaultValue">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SalePriceAdjustmentSetDefaultValueExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription> 
+  <!--销售调价单--> 
+  <subcription event="UFIDA.U9.SPR.SalePriceAdjustment.SalePriceAdjustment.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SalePriceAdjustmentUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--销售订单变更单-->
+  <subcription event="UFIDA.U9.SM.SOModify.SOModify.SetDefaultValue">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SOModifySetDefaultValueExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription> 
+  <subcription event="UFIDA.U9.SM.SOModify.SOModify.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.SOModifyUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  
+  
+  <!--采购订单默认值-->
+  <subcription event="UFIDA.U9.PM.PO.PurchaseOrder.SetDefaultValue">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.PurchaseOrderSetDefaltValueExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--采购订单-->
+  <subcription event="UFIDA.U9.PM.PO.PurchaseOrder.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.PurchaseOrderUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <!--PO变更单-->
+  <subcription event="UFIDA.U9.PM.POChange.POModify.SetDefaultValue">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.POModifySetDefaultValueExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+  <subcription event="UFIDA.U9.PM.POChange.POModify.Updated">
+    <subscriber type="UFIDA.U9.Cust.OPD.PlugBE.POModifyUpdatedExtend,
+                UFIDA.U9.Cust.OPD.PlugBE.dll" />
+  </subcription>
+</pub-sub>

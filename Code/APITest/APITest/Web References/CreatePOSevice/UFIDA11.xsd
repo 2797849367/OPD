@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="UFSoft.UBF.Business.BusinessEntity" elementFormDefault="qualified" targetNamespace="UFSoft.UBF.Business.BusinessEntity" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd14" namespace="UFSoft.UBF.PL" />
+  <xs:complexType name="EntityKey">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="UFSoft.UBF.PL" base="q1:ObjectKeyX">
+        <xs:sequence />
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="EntityKey" nillable="true" type="tns:EntityKey" />
+</xs:schema>

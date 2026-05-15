@@ -1,0 +1,255 @@
+﻿
+
+
+
+
+
+
+
+
+namespace UFIDA.U9.Cust.HanYu.InterfaceSV.Proxy
+{
+	using System;
+	using System.Collections.Generic;
+	using System.Text;
+	using System.IO;
+	using System.ServiceModel;
+	using System.Runtime.Serialization;
+	using UFSoft.UBF;
+	using UFSoft.UBF.Exceptions;
+	using UFSoft.UBF.Util.Context;
+	using UFSoft.UBF.Service;
+	using UFSoft.UBF.Service.Base ;
+
+    [System.ServiceModel.ServiceContractAttribute(Namespace = "UFIDA.U9.Cust.HanYu.InterfaceSV")]
+    public interface IARBillHold
+    {
+		[OperationContract()]
+		UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData Do(UFSoft.UBF.Service.ISVContext context ,System.String docNo, System.String holdDate, System.String holdMode, System.String holdMoney, System.String holdType, System.String srcID, UFIDA.U9.Cust.HanYu.InterfaceSV.DescFlexSegmentsDTOData descFlexFieldInfo);
+    }
+
+    [Serializable]    
+    public class ARBillHoldProxy : ServiceProxyBase//, UFIDA.U9.Cust.HanYu.InterfaceSV.Proxy.IARBillHold
+    {
+	#region Fields	
+				private System.String docNo ;
+						private System.String holdDate ;
+						private System.String holdMode ;
+						private System.String holdMoney ;
+						private System.String holdType ;
+						private System.String srcID ;
+						private UFIDA.U9.Cust.HanYu.InterfaceSV.DescFlexSegmentsDTOData descFlexFieldInfo ;
+			
+	#endregion	
+		
+	#region Properties
+	
+				
+
+		/// <summary>
+		/// 挂起单号 (该属性可为空,且无默认值)
+		/// 应收单挂起服务.Misc.挂起单号
+		/// </summary>
+		/// <value>System.String</value>
+		public System.String DocNo
+		{
+			get	
+			{	
+				return this.docNo;
+			}
+
+			set	
+			{	
+				this.docNo = value;	
+			}
+		}		
+						
+
+		/// <summary>
+		/// 挂起日期 (该属性可为空,且无默认值)
+		/// 应收单挂起服务.Misc.挂起日期
+		/// </summary>
+		/// <value>System.String</value>
+		public System.String HoldDate
+		{
+			get	
+			{	
+				return this.holdDate;
+			}
+
+			set	
+			{	
+				this.holdDate = value;	
+			}
+		}		
+						
+
+		/// <summary>
+		/// 挂起方式 (该属性可为空,且无默认值)
+		/// 应收单挂起服务.Misc.挂起方式
+		/// </summary>
+		/// <value>System.String</value>
+		public System.String HoldMode
+		{
+			get	
+			{	
+				return this.holdMode;
+			}
+
+			set	
+			{	
+				this.holdMode = value;	
+			}
+		}		
+						
+
+		/// <summary>
+		/// 挂起总金额 (该属性可为空,且无默认值)
+		/// 应收单挂起服务.Misc.挂起总金额
+		/// </summary>
+		/// <value>System.String</value>
+		public System.String HoldMoney
+		{
+			get	
+			{	
+				return this.holdMoney;
+			}
+
+			set	
+			{	
+				this.holdMoney = value;	
+			}
+		}		
+						
+
+		/// <summary>
+		/// 挂起类型 (该属性可为空,且无默认值)
+		/// 应收单挂起服务.Misc.挂起类型
+		/// </summary>
+		/// <value>System.String</value>
+		public System.String HoldType
+		{
+			get	
+			{	
+				return this.holdType;
+			}
+
+			set	
+			{	
+				this.holdType = value;	
+			}
+		}		
+						
+
+		/// <summary>
+		/// Src1ID (该属性可为空,且无默认值)
+		/// 应收单挂起服务.Misc.Src1ID
+		/// </summary>
+		/// <value>System.String</value>
+		public System.String SrcID
+		{
+			get	
+			{	
+				return this.srcID;
+			}
+
+			set	
+			{	
+				this.srcID = value;	
+			}
+		}		
+						
+
+		/// <summary>
+		/// 实体扩展字段集合 (该属性可为空,且无默认值)
+		/// 应收单挂起服务.Misc.实体扩展字段集合
+		/// </summary>
+		/// <value>UFIDA.U9.Cust.HanYu.InterfaceSV.DescFlexSegmentsDTO</value>
+		public UFIDA.U9.Cust.HanYu.InterfaceSV.DescFlexSegmentsDTOData DescFlexFieldInfo
+		{
+			get	
+			{	
+				return this.descFlexFieldInfo;
+			}
+
+			set	
+			{	
+				this.descFlexFieldInfo = value;	
+			}
+		}		
+			
+	#endregion	
+
+
+	#region Constructors
+        public ARBillHoldProxy()
+        {
+        }
+        #endregion
+        
+        #region 跨site调用
+        public UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData Do(string targetSite)
+        {
+  			InitKeyList() ;
+			UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData result = (UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData)InvokeBySite<UFIDA.U9.Cust.HanYu.InterfaceSV.Proxy.IARBillHold>(targetSite);
+			return GetRealResult(result);
+        }
+        #endregion end跨site调用
+
+		#region 跨组织调用
+        public UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData Do(long targetOrgId)
+        {
+  			InitKeyList() ;
+			UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData result = (UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData)InvokeByOrg<UFIDA.U9.Cust.HanYu.InterfaceSV.Proxy.IARBillHold>(targetOrgId);
+			return GetRealResult(result);
+        }
+		#endregion end跨组织调用
+
+		#region Public Method
+		
+        public UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData Do()
+        {
+  			InitKeyList() ;
+ 			UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData result = (UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData)InvokeAgent<UFIDA.U9.Cust.HanYu.InterfaceSV.Proxy.IARBillHold>();
+			return GetRealResult(result);
+        }
+        
+		protected override object InvokeImplement<T>(T oChannel)
+        {
+			IContext context = ContextManager.Context;			
+
+            IARBillHold channel = oChannel as IARBillHold;
+            if (channel != null)
+            {
+			UFSoft.UBF.Service.ISVContext isvContext =  GetISVContext(context);
+			return channel.Do(isvContext , docNo, holdDate, holdMode, holdMoney, holdType, srcID, descFlexFieldInfo);
+
+	    }
+            return  null;
+        }
+		#endregion
+		
+		//处理由于序列化导致的返回值接口变化，而进行返回值的实际类型转换处理．
+		private UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData GetRealResult(UFIDA.U9.Cust.HanYu.InterfaceSV.ResultDTOData result)
+		{
+
+				return result ;
+		}
+		#region  Init KeyList 
+		//初始化SKey集合--由于接口不一样.BP.SV都要处理
+		private void InitKeyList()
+		{
+			System.Collections.Hashtable dict = new System.Collections.Hashtable() ;
+																																				{
+				if (DescFlexFieldInfo != null)
+				{
+					DescFlexFieldInfo.DoSerializeKeyList(dict);
+				}
+			}
+		
+		}
+		#endregion 
+
+    }
+}
+

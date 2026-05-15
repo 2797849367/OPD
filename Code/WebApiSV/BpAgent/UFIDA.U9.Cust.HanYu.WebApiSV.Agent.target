@@ -1,0 +1,356 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    
+	<Compile Include="CreateBaseSV\CreateItemMasterAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateBaseSV\CreateCustomerAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateBaseSV\CreateSupplierAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateRCVAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreatePurReturnAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CteateSaleReturnAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateIssueDocAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreatRecedeIssueDocAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateRcvRptDocAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateMOAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateMiscShipmentAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateMiscRcvTransAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateTransferOutAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateCompRptSrvAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateInvSheetForOtherAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateCheckDiffAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateImportRecBillAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateImportPayBillAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreatePMPOAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreatePMRCVAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreatePMRtnAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreatePMIssueDocAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreatePMRecedeIssueDocAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateAdjustmentAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="CreateDocSV\CreateShipAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\TestInterfaceAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\QueryDocAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateRcvAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\DocRetFromMRPAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateMiscShipAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateCompleteRptsAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateMiscRcvAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateTransferInAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateTransferOutAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateItemMasterAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateGLVoucherAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateProjectAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateSOAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateShipAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateRMAAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateTransferFormAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateCustomerAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreatePRAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\BatchCreateItemMasterAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\BatchCreateBOMMasterAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateSupplierAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateRecBillHeadAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreatePayBillHeadAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateFOAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\UpdateFoLineQtyAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateLendTransAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateLendBackTransAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\UpdateDefineValueAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreatePersonAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreatePOAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateASNAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateRcvRptDocAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\InterfaceSendAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\DispatchInterfaceSendAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateAPBillHeadAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateLotMasterAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateStdWorkingHoursAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateAssetCardAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateProductPackagingMainAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\CreateARBillHeadAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+    
+	<Compile Include="InterfaceSV\ARBillHoldAgent.cs" > 
+	    <Inproject>true</Inproject>
+	</Compile>
+
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="UBF.System, Version=1.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+        <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UBF.System.dll</HintPath>
+        <SpecificVersion>False</SpecificVersion>
+        <Private>False</Private>
+   </Reference>
+    <Reference Include="UFSoft.UBF.Util.Data, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Util.Data.dll</HintPath>      
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Business, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Business.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+   </Reference>
+    <Reference Include="UFSoft.UBF.PL, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.PL.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.View.Query.dll, Version=2.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.View.Query.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>False</Private>
+    </Reference>
+<Reference Include="UFSoft.UBF.Service, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Service.dll</HintPath>
+       <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Execution, Version=2.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Execution.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+       <Private>False</Private>
+    </Reference> 
+    <Reference Include="UFSoft.UBF.AopFrame, Version=2.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.AopFrame.dll</HintPath>
+      <SpecificVersion>False</SpecificVersion>
+        <Private>False</Private>
+   </Reference> 
+  <Reference Include="UBFEngineHosting, Version=1.0.0.0, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+    <SpecificVersion>False</SpecificVersion>
+    <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UBFEngineHosting.dll</HintPath>
+    <Private>False</Private>
+  </Reference>
+ 
+    <Reference Include="UFSoft.UBF.MD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+        <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.MD.dll</HintPath>
+        <SpecificVersion>False</SpecificVersion>
+        <Private>False</Private>
+   </Reference>
+    <Reference Include="UFSoft.UBF.Sys.Database, Version=1.0.0.1, Culture=neutral, PublicKeyToken=aed5b8b71060d80b, processorArchitecture=MSIL">
+        <HintPath>D:\yonyou\UBFCE\U9.VOB.Product.UBF\UBFStudio\Runtime\UFSoft.UBF.Sys.Database.dll</HintPath>
+        <SpecificVersion>False</SpecificVersion>
+        <Private>False</Private>
+   </Reference>
+
+
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Deploy\UFIDA.U9.Cust.HanYu.WebApiSV.Deploy.csproj">
+      <Project>{75F2BB61-0FFD-402F-B2F9-5CAF0F818FAA}</Project>
+      <Package>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</Package>
+      <Name>UFIDA.U9.Cust.HanYu.WebApiSV.Deploy</Name>
+    </ProjectReference>
+
+  </ItemGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DocumentationFile>.\bin\Debug\UFIDA.U9.Cust.HanYu.WebApiSV.Agent.XML</DocumentationFile>
+  </PropertyGroup>
+  <PropertyGroup Condition="">
+    <PostBuildEvent>
+	if exist "D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\" goto copyfile
+	Md "D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\"
+	:copyfile
+	Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.Deploy.dll D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\  
+	Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.Deploy.pdb D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\  
+	Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.Agent.dll D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\  
+	Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.Agent.pdb D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\  
+	Copy $(TargetDir)\UFIDA.U9.Cust.HanYu.WebApiSV.Agent.xml D:\yonyou\UBFCE\U9.VOB.Product.Component\Unconfiged\Component\\  
+    </PostBuildEvent>
+   </PropertyGroup> 
+</Project>

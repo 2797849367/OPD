@@ -1,0 +1,203 @@
+<View ID="c53d073c-5d92-492f-a973-65f6f7e2c77b" AllowPersonalization="True" ChildLabelWidth="56" ChildRefWidth="20" DisplayName="料号结构" DisplayNameIndex="0" DisplayNameIndexStr="" DisplayNameResourceID="" DisplaySrcType="Custom" DisplaySrcUIFieldID="" DisplaySrcUIViewID="" GridBottomMargin="10" GridColumnCount="1" GridColumnSpace="0" GridLeftMargin="10" GridRightMargin="10" GridRowCount="2" GridRowSpace="10" GridTopMargin="10" GroupDisplayName="Key" Height="275" IsAutoSize="True" IsMainForm="True" LayoutType="GridBag" Name="ItemCodeStructureUIForm" Namespace="UFIDA.U9.Cust.HanYu.HanYuUI.ItemCodeStructureUIModel" TabStop="False" TemplateCode="UI_ModalFormOneColumn" TemplateType="CustomTemplate" UIModelID="a5ed909d-da1c-49b6-90bb-fd9d48392c8b" URI=".UI_弹出Form_1列WebPart" ViewID="4983" Width="315" X="10" Y="10">
+  <Columns>
+    <Column Fixed="True" Name="Column0" Type="Title" Width="295" />
+  </Columns>
+  <Rows>
+    <Row Fixed="True" Height="220" Name="Row0" />
+    <Row Fixed="True" Height="25" Name="Row1" />
+  </Rows>
+  <Providers />
+  <InParameters>
+    <Parameter DataType="String" IsConsumer="True" IsPersoner="False" Name="@LargeDefineCode" UIModelParameterName="@LargeDefineCode" UIViewID="ItemCodeStructureView" />
+    <Parameter DataType="String" IsConsumer="True" IsPersoner="False" Name="@MiddleDefineCode" UIModelParameterName="@MiddleDefineCode" UIViewID="ItemCodeStructureView" />
+    <Parameter DataType="String" IsConsumer="True" IsPersoner="False" Name="@SmallDefineCode" UIModelParameterName="@SmallDefineCode" UIViewID="ItemCodeStructureView" />
+  </InParameters>
+  <Card ID="c19bc680-8b9a-4d69-9801-ba068ae53ab4" ChildLabelWidth="60" ChildRefWidth="20" GridBottomMargin="0" GridColumnCount="3" GridColumnSpace="0" GridHeight="1" GridLeftMargin="0" GridRightMargin="0" GridRowCount="9" GridRowSpace="5" GridTopMargin="0" GridWidth="1" GridX="0" GridY="0" Height="220" LayoutType="GridBag" Name="Card0" TabIndex="1" TabStop="False" Width="295" X="10" Y="10">
+    <Columns>
+      <Column Fixed="True" Name="Column0" Type="Title" Width="145" />
+      <Column Fixed="True" Name="Column1" Type="Spacing" Width="5" />
+      <Column Fixed="True" Name="Column2" Width="145" />
+    </Columns>
+    <Rows>
+      <Row Fixed="True" Height="20" Name="Row0" />
+      <Row Fixed="True" Height="20" Name="Row1" />
+      <Row Fixed="True" Height="20" Name="Row2" />
+      <Row Fixed="True" Height="20" Name="Row3" />
+      <Row Fixed="True" Height="20" Name="Row4" />
+      <Row Fixed="True" Height="20" Name="Row5" />
+      <Row Fixed="True" Height="20" Name="Row6" />
+      <Row Fixed="True" Height="20" Name="Row7" />
+      <Row Fixed="True" Height="20" Name="Row8" />
+    </Rows>
+    <Label ID="bba733b9-873a-4c4e-8142-353cad495a50" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsSequence="False" Name="lblLargeCategory80" RelationControl="LargeCategory80" TabIndex="0" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="True" Width="145">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <Reference ID="3ca7af7b-fd05-49b7-9038-a8fd1ab4dc0f" CodeAttributeName="Code" CodeField="Code" CodeFieldUIFieldID="LargeCategoryCode" CodeFieldUIViewID="ItemCodeStructureView" DisplayFormat="19.0" Enabled="True" EntityName="ID" GridHeight="1" GridWidth="1" GridX="2" GridY="0" Height="20" IsNull="True" IsProperty="False" IsSequence="False" Name="LargeCategory80" NameAttributeName="Name" NameFieldUIFieldID="LargeCategoryName" NameFieldUIViewID="ItemCodeStructureView" PkeyField="ID" RefType="bf8005ab-e125-4cfa-8c76-e5574d621a99" RelationControl="lblLargeCategory80" TabIndex="1" TabStop="True" TextAlign="Right" TitleAlign="Left" TitleLocation="Left" UIFieldID="LargeCategory" UIViewID="ItemCodeStructureView" Visible="True" Width="145" WindowHeight="408" WindowWidth="580" X="150" Y="0">
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="TextChanged" Parameter="" Template="" />
+      </Events>
+      <RelationControls />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="ID" ColumnID="ID" TargetControlType="ReferenceModel" TargetID="LargeCategory80" TargetProperty="Key" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="编码" ColumnID="Code" TargetControlType="ReferenceModel" TargetID="LargeCategory80" TargetProperty="Value" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="名称" ColumnID="Name" TargetControlType="ReferenceModel" TargetID="LargeCategory80" TargetProperty="Text" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="简称" ColumnID="ShortName" TargetControlType="" TargetID="" TargetProperty="" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="描述" ColumnID="Description" TargetControlType="" TargetID="" TargetProperty="" />
+      <RefNameFields>
+        <RefNameField UIFieldID="Name" />
+      </RefNameFields>
+      <UIFilterBar Name="ReferenceFilter" />
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="BtnClick" Parameter="" Template="" />
+      </Events>
+    </Reference>
+    <Label ID="9ac54819-d414-411e-8b68-1e97c12475f0" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsSequence="False" Name="lblID89" RelationControl="ID89" TabIndex="2" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="False" Width="145" X="0" Y="25">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <NumberControl ID="f4bc7d05-4090-472d-b03a-c8e876d9cc25" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="False" IsProperty="False" IsSequence="True" MultiLine="False" Name="ID89" RelationControl="lblID89" TabIndex="3" TabStop="True" TextAlign="Right" TitleAlign="Left" TitleLocation="Left" UIFieldID="ID" UIViewID="ItemCodeStructureView" Visible="False" Width="145" X="150" Y="25">
+      <Events />
+      <RelationControls />
+      <PrecisionBind Name="PrecisionBind0" />
+      <RoundRuleBind Name="RoundRuleBind0" />
+      <ValueOfRoundByValueBind Name="ValueOfRoundByValueBind0" />
+      <CurrencyType Name="CurrencyType0" />
+    </NumberControl>
+    <Label ID="b72a0907-8ebf-43c3-a740-647fd42c4266" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsSequence="False" Name="lblSysVersion137" RelationControl="SysVersion137" TabIndex="4" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="False" Width="145" X="0" Y="25">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <NumberControl ID="f425e9de-d7cf-4b0f-86cb-d6e49494a6a0" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="False" IsProperty="False" IsSequence="False" MultiLine="False" Name="SysVersion137" RelationControl="lblSysVersion137" TabIndex="5" TabStop="True" TextAlign="Right" TitleAlign="Left" TitleLocation="Left" UIFieldID="SysVersion" UIViewID="ItemCodeStructureView" Visible="False" Width="145" X="150" Y="25">
+      <Events />
+      <RelationControls />
+      <PrecisionBind Name="PrecisionBind1" />
+      <RoundRuleBind Name="RoundRuleBind1" />
+      <ValueOfRoundByValueBind Name="ValueOfRoundByValueBind1" />
+      <CurrencyType Name="CurrencyType1" />
+    </NumberControl>
+    <Label ID="79d182c7-bc64-4939-b4cc-6f2eabed5664" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="1" Height="20" IsNull="True" IsSequence="False" Name="lblMiddleCategory137" RelationControl="MiddleCategory137" TabIndex="6" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="True" Width="145" X="0" Y="25">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <Reference ID="80d62c9d-5b60-433d-be30-59bc3ae2e4ff" CodeAttributeName="Code" CodeField="Code" CodeFieldUIFieldID="MiddleCategoryCode" CodeFieldUIViewID="ItemCodeStructureView" DisplayFormat="19.0" Enabled="True" EntityName="ID" GridHeight="1" GridWidth="1" GridX="2" GridY="1" Height="20" IsNull="True" IsProperty="False" IsSequence="False" Name="MiddleCategory137" NameAttributeName="Name" NameFieldUIFieldID="MiddleCategoryName" NameFieldUIViewID="ItemCodeStructureView" PkeyField="ID" RefType="b0284cfe-cd22-4d0e-9892-2f7f040904d5" RelationControl="lblMiddleCategory137" TabIndex="7" TabStop="True" TextAlign="Right" TitleAlign="Left" TitleLocation="Left" UIFieldID="MiddleCategory" UIViewID="ItemCodeStructureView" Visible="True" Width="145" WindowHeight="408" WindowWidth="580" X="150" Y="25">
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="TextChanged" Parameter="" Template="" />
+      </Events>
+      <RelationControls />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="ID" ColumnID="ID" TargetControlType="ReferenceModel" TargetID="MiddleCategory137" TargetProperty="Key" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="编码" ColumnID="Code" TargetControlType="ReferenceModel" TargetID="MiddleCategory137" TargetProperty="Value" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="简称" ColumnID="ShortName" TargetControlType="" TargetID="" TargetProperty="" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="名称" ColumnID="Name" TargetControlType="ReferenceModel" TargetID="MiddleCategory137" TargetProperty="Text" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="描述" ColumnID="Description" TargetControlType="" TargetID="" TargetProperty="" />
+      <RefNameFields>
+        <RefNameField UIFieldID="Name" />
+      </RefNameFields>
+      <UIFilterBar Name="ReferenceFilter">
+        <Parameter ContextID="" ControlID="LargeCategory80" ControlProperty="Value" ControlType="ReferenceModel" Name="Property" ParameterBindType="Bind2Control" />
+      </UIFilterBar>
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="BtnClick" Parameter="" Template="" />
+      </Events>
+    </Reference>
+    <Label ID="b832a6cc-00d8-4aff-84d9-04dba077c724" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="2" Height="20" IsNull="True" IsSequence="False" Name="lblSmallCategory104" RelationControl="SmallCategory104" TabIndex="8" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="True" Width="145" X="0" Y="50">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <Reference ID="2cbb9486-a55f-49bd-a191-6c5e33d43230" CodeAttributeName="Code" CodeField="Code" CodeFieldUIFieldID="SmallCategoryCode" CodeFieldUIViewID="ItemCodeStructureView" DisplayFormat="19.0" Enabled="True" EntityName="ID" GridHeight="1" GridWidth="1" GridX="2" GridY="2" Height="20" IsNull="True" IsProperty="False" IsSequence="False" Name="SmallCategory104" NameAttributeName="Name" NameFieldUIFieldID="SmallCategoryName" NameFieldUIViewID="ItemCodeStructureView" PkeyField="ID" RefType="3ead7010-dedc-43f9-b2f5-56f1c580417b" RelationControl="lblSmallCategory104" TabIndex="9" TabStop="True" TextAlign="Right" TitleAlign="Left" TitleLocation="Left" UIFieldID="SmallCategory" UIViewID="ItemCodeStructureView" Visible="True" Width="145" WindowHeight="408" WindowWidth="580" X="150" Y="50">
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="TextChanged" Parameter="" Template="" />
+      </Events>
+      <RelationControls />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="ID" ColumnID="ID" TargetControlType="ReferenceModel" TargetID="SmallCategory104" TargetProperty="Key" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="编码" ColumnID="Code" TargetControlType="ReferenceModel" TargetID="SmallCategory104" TargetProperty="Value" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="名称" ColumnID="Name" TargetControlType="ReferenceModel" TargetID="SmallCategory104" TargetProperty="Text" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="简称" ColumnID="ShortName" TargetControlType="" TargetID="" TargetProperty="" />
+      <ReferenceRelation Action="Clear" ColumnDisplayName="描述" ColumnID="Description" TargetControlType="" TargetID="" TargetProperty="" />
+      <RefNameFields>
+        <RefNameField UIFieldID="Name" />
+      </RefNameFields>
+      <UIFilterBar Name="ReferenceFilter">
+        <Parameter ContextID="" ControlID="MiddleCategory137" ControlProperty="Value" ControlType="ReferenceModel" Name="Property" ParameterBindType="Bind2Control" />
+      </UIFilterBar>
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="BtnClick" Parameter="" Template="" />
+      </Events>
+    </Reference>
+    <Label ID="e1006a0e-956a-40b6-a643-9c8061b1dfc4" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="3" Height="20" IsNull="True" IsSequence="False" Name="lblPipelinedCode122" RelationControl="PipelinedCode122" TabIndex="10" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="True" Width="145" X="0" Y="75">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <NumberControl ID="19ad6614-4340-4299-be95-8750c9334e99" DisplayFormat="19.0" Enabled="True" GridHeight="1" GridWidth="1" GridX="2" GridY="3" Height="20" IsNull="True" IsProperty="False" IsSequence="False" MultiLine="False" Name="PipelinedCode122" RelationControl="lblPipelinedCode122" TabIndex="11" TabStop="True" TextAlign="Right" TitleAlign="Left" TitleLocation="Left" UIFieldID="PipelinedCode" UIViewID="ItemCodeStructureView" Visible="True" Width="145" X="150" Y="75">
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="TextChanged" Parameter="" Template="" />
+      </Events>
+      <RelationControls />
+      <PrecisionBind Name="PrecisionBind2" />
+      <RoundRuleBind Name="RoundRuleBind2" />
+      <ValueOfRoundByValueBind Name="ValueOfRoundByValueBind2" />
+      <CurrencyType Name="CurrencyType2" />
+    </NumberControl>
+    <Label ID="71316af4-e9fd-4bb7-bd4a-261bb1fdf64c" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsSequence="False" Name="lblLargeDefineCode140" RelationControl="LargeDefineCode140" TabIndex="12" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="False" Width="145" X="0" Y="100">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <TextBox ID="e5108432-3cdf-4f56-90de-74e1031739b6" DisplayFormat="50" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsProperty="False" IsSequence="False" MultiLine="False" Name="LargeDefineCode140" RelationControl="lblLargeDefineCode140" TabIndex="13" TabStop="True" TextAlign="Left" TitleAlign="Left" TitleLocation="Left" UIFieldID="LargeDefineCode" UIViewID="ItemCodeStructureView" Visible="False" Width="145" X="150" Y="100">
+      <Events />
+      <RelationControls />
+    </TextBox>
+    <Label ID="033eeb53-ede8-4f43-ab5b-061fbe143b36" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsSequence="False" Name="lblMiddleDefineCode134" RelationControl="MiddleDefineCode134" TabIndex="14" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="False" Width="145" X="0" Y="125">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <TextBox ID="7d8ebf04-2b64-414a-bf63-338d7e46098d" DisplayFormat="50" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsProperty="False" IsSequence="False" MultiLine="False" Name="MiddleDefineCode134" RelationControl="lblMiddleDefineCode134" TabIndex="15" TabStop="True" TextAlign="Left" TitleAlign="Left" TitleLocation="Left" UIFieldID="MiddleDefineCode" UIViewID="ItemCodeStructureView" Visible="False" Width="145" X="150" Y="125">
+      <Events />
+      <RelationControls />
+    </TextBox>
+    <Label ID="cfdaede4-114d-4a98-a897-855cf54f0cd1" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsSequence="False" Name="lblSmallDefineCode120" RelationControl="SmallDefineCode120" TabIndex="16" TabStop="True" TitleAlign="Right" TitleLocation="Left" UIFieldID="" UIViewID="" Visible="False" Width="145" X="0" Y="150">
+      <Events />
+      <RelationControls />
+      <Events />
+    </Label>
+    <TextBox ID="06bd01e6-a1fd-40b8-9074-7d0a00cdb5c6" DisplayFormat="50" Enabled="True" GridHeight="1" GridWidth="1" GridX="0" GridY="0" Height="20" IsNull="True" IsProperty="False" IsSequence="False" MultiLine="False" Name="SmallDefineCode120" RelationControl="lblSmallDefineCode120" TabIndex="17" TabStop="True" TextAlign="Left" TitleAlign="Left" TitleLocation="Left" UIFieldID="SmallDefineCode" UIViewID="ItemCodeStructureView" Visible="False" Width="145" X="150" Y="150">
+      <Events />
+      <RelationControls />
+    </TextBox>
+  </Card>
+  <Card ID="625725db-3309-4527-aaf1-8c317b27005b" ChildLabelWidth="60" ChildRefWidth="20" FunctionBar="FunctionBar" GridBottomMargin="0" GridColumnCount="6" GridColumnSpace="0" GridHeight="1" GridLeftMargin="0" GridRightMargin="10" GridRowCount="1" GridRowSpace="0" GridTopMargin="0" GridWidth="1" GridX="0" GridY="1" Height="25" LayoutType="GridBag" Name="Card1" TabIndex="2" TabStop="False" Width="295" X="10" Y="240">
+    <Columns>
+      <Column Fixed="True" Name="Column6" Width="5" />
+      <Column Fixed="True" Name="Column1" Type="Spacing" Width="80" />
+      <Column Fixed="True" Name="Column2" Type="Spacing" Width="30" />
+      <Column Fixed="True" Name="Column3" Type="Spacing" Width="80" />
+      <Column Fixed="True" Name="Column4" Type="Spacing" Width="10" />
+      <Column Fixed="True" Name="Column5" Type="Spacing" Width="80" />
+    </Columns>
+    <Rows>
+      <Row Fixed="False" Height="20" Name="Row0" />
+    </Rows>
+    <Button ID="1f124504-46f3-442a-9a41-77e3b0788983" AccessKey="Z" DisplayName="" DisplayNameIndexStr="1" DisplayNameResourceID="020a5365-8f12-4970-b8df-17ce3ae60a68" DisplaySrcType="PublicResource" DisplaySrcUIFieldID="OnBtnClose" DisplaySrcUIViewID="ResourceView" GridHeight="1" GridWidth="1" GridX="5" GridY="0" Height="20" Name="BtnClose" TabIndex="3" TabStop="True" Width="80" X="205" Y="0">
+      <Events>
+        <Event ActionName="OnClose" EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="Click" Parameter="CancelClick" Template=".\UITpls\WebPart\ViewCodeBehindCommon.tpl" />
+      </Events>
+    </Button>
+    <Button ID="e6fe8fd8-866d-4d3f-bdc1-b57346a4d02c" AccessKey="" DisplayName="" DisplayNameIndexStr="1" DisplayNameResourceID="626ebf9b-f65a-4dd5-8f32-96f84919878c" DisplaySrcType="PublicResource" DisplaySrcUIFieldID="OnBtnOk" DisplaySrcUIViewID="ResourceView" GridHeight="1" GridWidth="1" GridX="3" GridY="0" Height="20" Name="BtnOk" TabIndex="2" TabStop="True" Width="80" X="115" Y="0">
+      <Events>
+        <Event ActionName="OnOk" EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="Click" Parameter="OKClick" Template=".\UITpls\WebPart\RefCodeBehindCommon.tpl" />
+      </Events>
+    </Button>
+    <Button ID="90735a81-1650-4652-8f94-4074fb1acf67" AccessKey="" DisplayName="" DisplayNameIndexStr="1" DisplayNameResourceID="6ac671d4-6527-45e6-accc-cc1342244f0a" DisplaySrcType="PublicResource" DisplaySrcUIFieldID="OnBtnClear" DisplaySrcUIViewID="ResourceView" GridHeight="1" GridWidth="1" GridX="1" GridY="0" Height="20" Name="BtnClear" TabIndex="1" TabStop="True" Width="80" X="5" Y="0">
+      <Events>
+        <Event EnableEvent="True" EventType="PostBack" IsDataBinding="True" IsDataCollect="True" Name="Click" Parameter="" Template="" />
+      </Events>
+    </Button>
+  </Card>
+  <Events />
+</View>

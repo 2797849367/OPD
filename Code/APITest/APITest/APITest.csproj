@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{163E544B-BA4A-4D5D-8A39-85270B9CA35C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>APITest</RootNamespace>
+    <AssemblyName>APITest</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UFIDA.U9.ISV.PM.PMISV">
+      <HintPath>..\..\..\..\..\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.PM.PMISV.dll</HintPath>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.PM.PMISV.Agent">
+      <HintPath>..\..\..\..\..\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.PM.PMISV.Agent.dll</HintPath>
+    </Reference>
+    <Reference Include="UFIDA.U9.ISV.PM.PMISV.Deploy">
+      <HintPath>..\..\..\..\..\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.ISV.PM.PMISV.Deploy.dll</HintPath>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMBE">
+      <HintPath>..\..\..\..\..\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMBE.dll</HintPath>
+    </Reference>
+    <Reference Include="UFIDA.U9.PM.PMBE.Deploy">
+      <HintPath>..\..\..\..\..\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.PM.PMBE.Deploy.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Service References\CreateSaleOrderSevice\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\CreateDocWebService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\CreatePOSevice\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Service References\CreateSaleOrderSevice\APITest.CreateSaleOrderSevice.UFIDAU9CustDemoSaleOrderDocSVResultDTOData.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\CreateSaleOrderSevice\CreateSaleOrderStub.wsdl" />
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA.wsdl" />
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA3.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA4.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA5.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\CreateSaleOrderSevice\UFIDA6.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\CreateSaleOrderStub.wsdl" />
+    <None Include="Web References\CreateDocWebService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDA.wsdl" />
+    <None Include="Web References\CreateDocWebService\UFIDA.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDA0.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDA1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDA2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDA3.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDA4.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDA5.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreateDocWebService\UFIDAU9CustDemoSaleOrderDocSVResultDTOData.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\CreatePOSevice\CreatePOSRVStub.wsdl" />
+    <None Include="Web References\CreatePOSevice\MessageBase.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\CreatePOSevice\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA.wsdl" />
+    <None Include="Web References\CreatePOSevice\UFIDA.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA0.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA10.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA11.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA12.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA13.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA14.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA15.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA3.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA4.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA5.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA6.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA7.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA8.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDA9.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\CreatePOSevice\UFIDAU9PMPOPurchaseOrderData.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://localhost/U9/Services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\CreateDocWebService\</RelPath>
+      <UpdateFromURL>http://localhost/U9/Services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>APITest_CreateDocWebService_CreateSaleOrderStub</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\CreatePOSevice\</RelPath>
+      <UpdateFromURL>http://localhost/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>APITest_CreatePOSevice_CreatePOSRVStub</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\CreateSaleOrderSevice\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\CreateSaleOrderSevice\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\CreateSaleOrderSevice\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\CreateSaleOrderSevice\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

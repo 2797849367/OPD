@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project id="714876e0-ed99-47ab-b458-468fa98356de" name="HanYuBP" displayName="HanYuBP" description="" help="" type="SV" assemblyName="UFIDA.U9.Cust.HanYu.HanYuBP" mapProject="" resourceName="" projectVersion="Normal">
+  <Imports>
+    <Import id="fad1b180-df43-461d-affc-15f2ea611a5c" name="HanYuBE" displayName="HanYuBE" description="" help="" componentid="3f5a1517-1538-4674-9ed3-bc3f5655609c" path="D:\yonyou\UBFV60\U9.VOB.Product.Metadata\Unconfiged\Metadata\UFIDA.U9.Cust.HanYu.HanYuBE.MetaData.dll" type="BE" isRuntime="True" />
+  </Imports>
+  <SourceControl />
+  <ItemGroup>
+    <Item id="b1eba85b-ad3e-4dfa-be47-ee686bbb3f31" name="InterfaceLogBP.ubfsvr" displayName="InterfaceLogBP.ubfsvr" description="" help="" include="InterfaceLogBP.ubfsvr" type="BE" />
+  </ItemGroup>
+</Project>

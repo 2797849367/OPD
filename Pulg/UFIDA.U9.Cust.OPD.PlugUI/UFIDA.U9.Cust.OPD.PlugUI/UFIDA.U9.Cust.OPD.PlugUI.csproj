@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B3E09E71-CA65-47FF-BD5E-FC719CC74E1D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>UFIDA.U9.Cust.OPD.PlugUI</RootNamespace>
+    <AssemblyName>UFIDA.U9.Cust.OPD.PlugUI</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\bin\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UBF.System">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UBF.System.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.MFG.BOM.BOMBatchChangeUI.WebPart, Version=25.5401.35658.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\UILib\UFIDA.U9.CBO.MFG.BOM.BOMBatchChangeUI.WebPart.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.MFG.BOM.BOMUI.WebPart, Version=25.5401.37299.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\UILib\UFIDA.U9.CBO.MFG.BOM.BOMUI.WebPart.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.CBO.Pub.Item.ItemUI.WebPart, Version=25.5401.53311.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\UILib\UFIDA.U9.CBO.Pub.Item.ItemUI.WebPart.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Cust.HanYu.HanYuBE">
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.Cust.HanYu.HanYuBE.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Cust.HanYu.HanYuBE.Deploy">
+      <HintPath>D:\yonyou\U9V60\Portal\ApplicationServer\Libs\UFIDA.U9.Cust.HanYu.HanYuBE.Deploy.dll</HintPath>
+    </Reference>
+    <Reference Include="UFIDA.U9.Cust.HanYu.HanYuBP">
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.Cust.HanYu.HanYuBP.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Cust.HanYu.HanYuBP.Agent">
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.Cust.HanYu.HanYuBP.Agent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.Cust.HanYu.HanYuBP.Deploy">
+      <HintPath>..\..\..\..\..\yonyou\U9CE\Portal\ApplicationServer\Libs\UFIDA.U9.Cust.HanYu.HanYuBP.Deploy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.SCM.SD.SOUI.WebPart">
+      <HintPath>D:\yonyou\U9V50\Portal\UILib\UFIDA.U9.SCM.SD.SOUI.WebPart.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFIDA.U9.UI.PDHelper, Version=25.5401.9730.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\U9V50\Portal\UBFLib\UFIDA.U9.UI.PDHelper.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.AopFrame">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.AopFrame.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Business">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.Business.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Execution, Version=25.5401.16450.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.Execution.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.PL">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.PL.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Sys.Database, Version=25.5401.9059.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\U9V50\Portal\ApplicationServer\bin\UFSoft.UBF.Sys.Database.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.ActionProcess, Version=25.5401.231.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\U9V50\Portal\UBFLib\UFSoft.UBF.UI.ActionProcess.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.Controls.Interface">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.UI.Controls.Interface.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.Engine.Runtime">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.UI.Engine.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.FormProcess">
+      <HintPath>D:\yonyou\U9V50\Portal\UBFLib\UFSoft.UBF.UI.FormProcess.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.IView">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.UI.IView.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.JMF.Base, Version=25.5401.24444.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.JMF.Base.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.JMF.Controls.Adapters, Version=25.5401.21451.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.JMF.Controls.Adapters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.JMF.Controls.Association, Version=25.5401.15788.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.JMF.Controls.Association.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.JMF.Controls.BaseControls, Version=25.5401.31886.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.JMF.Controls.BaseControls.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.JMF.Controls.Personal, Version=25.5401.15788.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.JMF.Controls.Personal.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.JMF.Controls.UFDataGrid, Version=25.5401.28898.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.JMF.Controls.UFDataGrid.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.JMF.Forms.FormProcess, Version=25.5401.34806.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.JMF.Forms.FormProcess.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.MD.Runtime">
+      <HintPath>D:\yonyou\U9V50\Portal\UBFLib\UFSoft.UBF.UI.MD.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.MVC, Version=25.5401.34806.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\yonyou\U9V60\Portal\bin\UFSoft.UBF.UI.MVC.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.Portal">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.UI.Portal.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.State, Version=25.5401.17621.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\yonyou\U9V60\Portal\UBFLib\UFSoft.UBF.UI.State.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.WebControls.Association, Version=25.5401.8580.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\U9V50\Portal\bin\UFSoft.UBF.UI.WebControls.Association.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.WebControls.BaseComponent">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.UI.WebControls.BaseComponent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.UI.WebControls.UFDataGrid">
+      <HintPath>D:\yonyou\U9V50\Portal\bin\UFSoft.UBF.UI.WebControls.UFDataGrid.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Util.Data, Version=25.5401.15501.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\U9V50\Portal\bin\UFSoft.UBF.Util.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.Util.DataAccess, Version=25.5401.8193.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\U9V50\Portal\bin\UFSoft.UBF.Util.DataAccess.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UFSoft.UBF.View.Query, Version=25.5401.9059.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\U9V50\Portal\bin\UFSoft.UBF.View.Query.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BOMBatchChangeMainUIForm.cs" />
+    <Compile Include="BomMainUIFormExtend.cs" />
+    <Compile Include="CommonFunction.cs" />
+    <Compile Include="ItemMainUIFormWebPart.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ShowAlert.cs" />
+    <Compile Include="SOMainUIFormWebPart.cs" />
+    <Compile Include="UIJMFPlugHelper.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="WebPartExtend_CustOPD.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

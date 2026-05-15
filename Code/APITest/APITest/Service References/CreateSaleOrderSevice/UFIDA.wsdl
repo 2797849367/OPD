@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://www.UFIDA.org" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.UFIDA.org" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://www.UFIDA.org/Imports">
+      <xsd:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd0" namespace="http://www.UFIDA.org" />
+      <xsd:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd2" namespace="UFSoft.UBF.Service" />
+      <xsd:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd3" namespace="http://www.UFIDA.org/EntityData" />
+      <xsd:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/UFSoft.UBF.PL.Engine" />
+      <xsd:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd5" namespace="UFSoft.UBF.Util.Data" />
+      <xsd:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd6" namespace="http://schemas.datacontract.org/2004/07/System.Data" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder_Do_InputMessage">
+    <wsdl:part name="parameters" element="tns:Do" />
+  </wsdl:message>
+  <wsdl:message name="UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder_Do_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoResponse" />
+  </wsdl:message>
+  <wsdl:portType name="UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder">
+    <wsdl:operation name="Do">
+      <wsdl:input wsaw:Action="http://www.UFIDA.org/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder/Do" message="tns:UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder_Do_InputMessage" />
+      <wsdl:output wsaw:Action="http://www.UFIDA.org/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder/DoResponse" message="tns:UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder_Do_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+</wsdl:definitions>

@@ -1,0 +1,2699 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>BOM多阶标准成本表</Name>
+  <MyName>BOM多阶标准成本表</MyName>
+  <ReportID>07004271-c5c5-401f-b2e3-d3833005e4a9</ReportID>
+  <RuntimNoPagging>false</RuntimNoPagging>
+  <SetPageRows>false</SetPageRows>
+  <RowNumberOnPage>0</RowNumberOnPage>
+  <Language>zh-CN</Language>
+  <Author>李康华</Author>
+  <Designer>BOM多阶标准成本表</Designer>
+  <DynamicMatrixTable />
+  <BaseMeasure>Mil</BaseMeasure>
+  <UserMeasure>Inch</UserMeasure>
+  <Width>19610</Width>
+  <PageSet>
+    <CanNotModifiedOnRuntime>false</CanNotModifiedOnRuntime>
+    <Margin>
+      <Left>300</Left>
+      <Right>300</Right>
+      <Top>300</Top>
+      <Bottom>300</Bottom>
+    </Margin>
+    <Height>11690</Height>
+    <Width>8270</Width>
+    <Landscape>false</Landscape>
+    <PaperType>A4</PaperType>
+  </PageSet>
+  <ReportHeader name="ReportHeader">
+    <Hide>false</Hide>
+    <ReportItems>
+      <TextBoxs>
+        <TextBox name="TextBox_64">
+          <Style>
+            <FormatStyle />
+            <Front />
+            <Alignment />
+            <Background />
+            <Padding />
+            <Font>
+              <Size>16</Size>
+              <FontWeight>Bold</FontWeight>
+            </Font>
+            <Border>
+              <Color>White,White,White,White,White</Color>
+            </Border>
+          </Style>
+          <Location>
+            <Top>530</Top>
+            <Left>8460</Left>
+          </Location>
+          <Width>2580</Width>
+          <Height>390</Height>
+          <Text>BOM多阶标准成本表</Text>
+          <IsBookMark>false</IsBookMark>
+        </TextBox>
+      </TextBoxs>
+      <Cells />
+    </ReportItems>
+    <Style>
+      <Background />
+    </Style>
+    <PrintModel>PrintOnFirstPage</PrintModel>
+  </ReportHeader>
+  <ReportFooter name="ReportFooter">
+    <Hide>false</Hide>
+    <ReportItems>
+      <Cells />
+    </ReportItems>
+    <Style>
+      <Background />
+    </Style>
+    <PrintModel>PrintOnLastPage</PrintModel>
+  </ReportFooter>
+  <ReportBody name="ReportDetail">
+    <Height>1800</Height>
+    <Hide>false</Hide>
+    <ReportItems>
+      <Tables>
+        <Table name="Table_1">
+          <ColumnInfo>
+            <Column>
+              <Width>1000</Width>
+              <Name>TuoCode</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>TuoName</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>TuoSpecs</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>TuoUOM</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>TuoItemForm</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>TuoQty</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>iLevel</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>iLevelNew</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>ItemCode</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>ItemName</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>ItemSpecs</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>UOMName</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>itemForm</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>stdqty</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>RealQty</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>SumQty</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>Scrap</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>ScrapQty</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+              <Name>ParentQty</Name>
+            </Column>
+            <Column>
+              <Width>800</Width>
+              <Name>OperationNum</Name>
+            </Column>
+            <Column>
+              <Width>1000</Width>
+            </Column>
+          </ColumnInfo>
+          <Style>
+            <Border>
+              <Color>Black,Black,Black,Black,Black</Color>
+            </Border>
+            <Font />
+            <Padding />
+            <Background />
+            <WholeBorder />
+          </Style>
+          <Header>
+            <RowInfos>
+              <RowInfo>
+                <Height>250</Height>
+              </RowInfo>
+            </RowInfos>
+            <Rows>
+              <Row>
+                <Height>250</Height>
+                <TableCells>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>10</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_1">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>子件规格</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>18</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_2">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>母件底数</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>20</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_3">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>9</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_10">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>子件品名</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>8</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_13">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>子件料号</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>7</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_16">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>项次</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>6</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_19">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>层次</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>5</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_22">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>数量</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>4</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_25">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>成品物料属性</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>3</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_28">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>成品单位</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>2</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_31">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>成品规格</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>1</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_34">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>成品品名</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>0</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_37">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>成品料号</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>12</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_40">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>物料属性</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>11</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_43">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>单位</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>15</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_46">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>总用量</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>14</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_49">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>单位用量</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>13</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_52">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>BOM用量</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>17</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_55">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>固定损耗</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>16</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_58">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>变动损耗率</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>19</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_61">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Center</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>投料工序</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                </TableCells>
+              </Row>
+            </Rows>
+          </Header>
+          <Footer>
+            <RowInfos>
+              <RowInfo>
+                <Height>250</Height>
+              </RowInfo>
+            </RowInfos>
+            <Rows>
+              <Row>
+                <Height>250</Height>
+                <TableCells>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>10</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_7">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>18</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_8">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>20</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_9">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>9</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_12">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>8</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_15">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>7</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_18">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>6</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_21">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>5</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_24">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>4</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_27">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>3</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_30">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>2</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_33">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>1</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_36">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>0</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_39">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>12</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_42">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>11</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_45">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>15</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_48">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>14</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_51">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>13</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_54">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>17</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_57">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>16</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_60">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>19</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_63">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                </TableCells>
+              </Row>
+            </Rows>
+          </Footer>
+          <Detail>
+            <RowInfos>
+              <RowInfo>
+                <Height>250</Height>
+              </RowInfo>
+            </RowInfos>
+            <Rows>
+              <Row>
+                <Height>250</Height>
+                <TableCells>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>10</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_4">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!ItemSpecs.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>18</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_5">
+                          <Style>
+                            <FormatStyle>
+                              <Format>{n,4}</Format>
+                            </FormatStyle>
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Right</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!ParentQty.Value</Text>
+                          <DataType>Number</DataType>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>20</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_6">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>9</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_11">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!ItemName.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>8</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_14">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!ItemCode.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>7</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_17">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!iLevelNew.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>6</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_20">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!iLevel.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>5</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_23">
+                          <Style>
+                            <FormatStyle>
+                              <Format>{n,2}</Format>
+                            </FormatStyle>
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Right</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!TuoQty.Value</Text>
+                          <DataType>Number</DataType>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>4</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_26">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!TuoItemForm.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>3</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_29">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!TuoUOM.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>2</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_32">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!TuoSpecs.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>1</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_35">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!TuoName.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>0</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_38">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>1000</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!TuoCode.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>12</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_41">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!itemForm.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>11</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_44">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!UOMName.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>15</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_47">
+                          <Style>
+                            <FormatStyle>
+                              <Format>{n,4}</Format>
+                            </FormatStyle>
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Right</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!SumQty.Value</Text>
+                          <DataType>Number</DataType>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>14</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_50">
+                          <Style>
+                            <FormatStyle>
+                              <Format>{n,4}</Format>
+                            </FormatStyle>
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Right</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!RealQty.Value</Text>
+                          <DataType>Number</DataType>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>13</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_53">
+                          <Style>
+                            <FormatStyle>
+                              <Format>{n,4}</Format>
+                            </FormatStyle>
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Right</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!stdqty.Value</Text>
+                          <DataType>Number</DataType>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>17</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_56">
+                          <Style>
+                            <FormatStyle>
+                              <Format>{n,4}</Format>
+                            </FormatStyle>
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Right</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!ScrapQty.Value</Text>
+                          <DataType>Number</DataType>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>16</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_59">
+                          <Style>
+                            <FormatStyle>
+                              <Format>{n,4}</Format>
+                            </FormatStyle>
+                            <Front />
+                            <Alignment>
+                              <Horizontal>Right</Horizontal>
+                            </Alignment>
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!Scrap.Value</Text>
+                          <DataType>Number</DataType>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                  <TableCell>
+                    <RowID>0</RowID>
+                    <ColumnID>19</ColumnID>
+                    <ReportItems>
+                      <TextBoxs>
+                        <TextBox name="TextBox_62">
+                          <Style>
+                            <FormatStyle />
+                            <Front />
+                            <Alignment />
+                            <Background />
+                            <Padding />
+                            <Font />
+                            <Border>
+                              <Color>Black,Black,Black,Black,Black</Color>
+                            </Border>
+                          </Style>
+                          <Location />
+                          <Width>800</Width>
+                          <Height>250</Height>
+                          <Text>=Fields!OperationNum.Value</Text>
+                          <IsBookMark>false</IsBookMark>
+                        </TextBox>
+                      </TextBoxs>
+                    </ReportItems>
+                  </TableCell>
+                </TableCells>
+              </Row>
+            </Rows>
+          </Detail>
+          <HoldTableHead>false</HoldTableHead>
+          <HeaderPrintModel>PrintOnEachPage</HeaderPrintModel>
+          <FooterPrintModel>PrintOnEachPage</FooterPrintModel>
+          <DetailSolidLines>25</DetailSolidLines>
+          <Location>
+            <Top>220</Top>
+            <Left>210</Left>
+          </Location>
+          <DataSetName>YTBOM</DataSetName>
+          <IsMegerGroup>false</IsMegerGroup>
+        </Table>
+      </Tables>
+      <Cells />
+    </ReportItems>
+    <Style>
+      <Background />
+    </Style>
+    <Container>Table</Container>
+  </ReportBody>
+  <ReportDataSources>
+    <ReportDataSource name="BOMYT">
+      <ShareDataSource>false</ShareDataSource>
+      <IntegratedSecurity>true</IntegratedSecurity>
+      <ProviderType>UFRPT</ProviderType>
+      <ConnectionString>Data Source=192.168.0.15;Initial Catalog=U9DATA;Persist Security Info=True;User ID=sa;Password=hy2022.U9DB</ConnectionString>
+      <ID>5f3e1eb1-076e-4111-8b3d-24517fa72564</ID>
+    </ReportDataSource>
+  </ReportDataSources>
+  <ReportDataQuerys>
+    <DataQuery name="YTBOM">
+      <DataSourceName>BOMYT</DataSourceName>
+      <Fields>
+        <Field name="ID">
+          <FieldName>ID</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>ID</DefaultLabel>
+          <OrderEnable>true</OrderEnable>
+          <SubFields />
+          <ReferenceFilterName>ID</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Org">
+          <FieldName>Org</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>Org</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="TuoItem">
+          <FieldName>TuoItem</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>TuoItem</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="TuoCode">
+          <FieldName>TuoCode</FieldName>
+          <DefaultLabel>主件品号</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <OrderEnable>true</OrderEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>TuoCode</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="TuoName">
+          <FieldName>TuoName</FieldName>
+          <DefaultLabel>主件品名</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>TuoName</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="TuoSpecs">
+          <FieldName>TuoSpecs</FieldName>
+          <DefaultLabel>主件规格</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>TuoSpecs</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="TuoUOM">
+          <FieldName>TuoUOM</FieldName>
+          <DefaultLabel>主件单位</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>TuoUOM</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="TuoItemForm">
+          <FieldName>TuoItemForm</FieldName>
+          <DefaultLabel>主件属性</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <SubFields />
+          <ReferenceFilterName>TuoItemForm</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="TuoQty">
+          <FieldName>TuoQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>数量</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>TuoQty</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Component">
+          <FieldName>Component</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>Component</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="OrgCode">
+          <FieldName>OrgCode</FieldName>
+          <DefaultLabel>OrgCode</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="OrgName">
+          <FieldName>OrgName</FieldName>
+          <DefaultLabel>OrgName</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ItemType">
+          <FieldName>ItemType</FieldName>
+          <DefaultLabel>ItemType</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="MasterItem">
+          <FieldName>MasterItem</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>MasterItem</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="iLevel">
+          <FieldName>iLevel</FieldName>
+          <DefaultLabel>层次</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <OrderEnable>true</OrderEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>iLevel</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="iLevelNew">
+          <FieldName>iLevelNew</FieldName>
+          <DefaultLabel>项次</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>iLevelNew</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="iLevelMemo">
+          <FieldName>iLevelMemo</FieldName>
+          <DefaultLabel>iLevelMemo</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Item">
+          <FieldName>Item</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>Item</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ItemCode">
+          <FieldName>ItemCode</FieldName>
+          <DefaultLabel>元件料号</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>ItemCode</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ItemName">
+          <FieldName>ItemName</FieldName>
+          <DefaultLabel>元件品名</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>ItemName</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ItemSpecs">
+          <FieldName>ItemSpecs</FieldName>
+          <DefaultLabel>元件规格</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>ItemSpecs</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="BOMVersionCode">
+          <FieldName>BOMVersionCode</FieldName>
+          <DefaultLabel>版本号</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>BOMVersionCode</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="UOM">
+          <FieldName>UOM</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>UOM</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="UOMName">
+          <FieldName>UOMName</FieldName>
+          <DefaultLabel>单位</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>UOMName</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="FormType">
+          <FieldName>FormType</FieldName>
+          <DataType>System.Int32</DataType>
+          <DefaultLabel>FormType</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="itemForm">
+          <FieldName>itemForm</FieldName>
+          <DefaultLabel>元件属性</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>itemForm</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Style">
+          <FieldName>Style</FieldName>
+          <DefaultLabel>Style</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="FixQty">
+          <FieldName>FixQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>FixQty</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="stdqty">
+          <FieldName>stdqty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>BOM用量</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>stdqty</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="RealQty">
+          <FieldName>RealQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>单位用量</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>RealQty</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="SumQty">
+          <FieldName>SumQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>总用量</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>SumQty</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Scrap">
+          <FieldName>Scrap</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>变动损耗%</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <Format>{p,2}</Format>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ZeroIsEmpty>true</ZeroIsEmpty>
+          <ReferenceFilterName>Scrap</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ScrapQty">
+          <FieldName>ScrapQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>固定损耗%</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <Format>{p,2}</Format>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ZeroIsEmpty>true</ZeroIsEmpty>
+          <ReferenceFilterName>ScrapQty</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ParentQty">
+          <FieldName>ParentQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>母件底数</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>ParentQty</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="OperationNum">
+          <FieldName>OperationNum</FieldName>
+          <DefaultLabel>投料工序</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>OperationNum</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="IssueStyle">
+          <FieldName>IssueStyle</FieldName>
+          <DefaultLabel>IssueStyle</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="PriceSource">
+          <FieldName>PriceSource</FieldName>
+          <DefaultLabel>取价来源</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>PriceSource</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="NetWeight">
+          <FieldName>NetWeight</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>净重KG</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <Format>{n,4}</Format>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ZeroIsEmpty>true</ZeroIsEmpty>
+          <ReferenceFilterName>NetWeight</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="IssueStyleName">
+          <FieldName>IssueStyleName</FieldName>
+          <DefaultLabel>发料方式</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>IssueStyleName</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Positions">
+          <FieldName>Positions</FieldName>
+          <DefaultLabel>插件位置</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>Positions</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Remark">
+          <FieldName>Remark</FieldName>
+          <DefaultLabel>备注</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>Remark</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="Craft">
+          <FieldName>Craft</FieldName>
+          <DefaultLabel>工艺</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>Craft</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="IsControlSupplier">
+          <FieldName>IsControlSupplier</FieldName>
+          <DefaultLabel>是否厂牌</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>IsControlSupplier</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="SubstituteStyle">
+          <FieldName>SubstituteStyle</FieldName>
+          <DefaultLabel>是否有替代</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>SubstituteStyle</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="EffectiveDate">
+          <FieldName>EffectiveDate</FieldName>
+          <DataType>System.DateTime</DataType>
+          <DefaultLabel>生效日期</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <Format>{D}</Format>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>EffectiveDate</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="BOMMaster">
+          <FieldName>BOMMaster</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>BOMMaster</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ForecastQty">
+          <FieldName>ForecastQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>边角料产出量</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <Format>{n,4}</Format>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ZeroIsEmpty>true</ZeroIsEmpty>
+          <ReferenceFilterName>ForecastQty</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="CostPercent">
+          <FieldName>CostPercent</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>边角料成本比例</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <Format>{p,4}</Format>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ZeroIsEmpty>true</ZeroIsEmpty>
+          <ReferenceFilterName>CostPercent</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StandardMaterial">
+          <FieldName>StandardMaterial</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>标准材料</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StandardMaterial</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StandardArtificial">
+          <FieldName>StandardArtificial</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>标准人工</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StandardArtificial</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StageArtificial">
+          <FieldName>StageArtificial</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>本阶人工</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StageArtificial</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StandardMakePartFee">
+          <FieldName>StandardMakePartFee</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>标准制费</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StandardMakePartFee</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StageMakePartFee">
+          <FieldName>StageMakePartFee</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>本阶制费</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StageMakePartFee</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StandardSubcontractPart">
+          <FieldName>StandardSubcontractPart</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>标准加工</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StandardSubcontractPart</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StageSubcontractPart">
+          <FieldName>StageSubcontractPart</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>本阶加工</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StageSubcontractPart</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StandardCost">
+          <FieldName>StandardCost</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>标准成本</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StandardCost</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="StageSubCost">
+          <FieldName>StageSubCost</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>本阶成本</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>StageSubCost</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ComponentType">
+          <FieldName>ComponentType</FieldName>
+          <DataType>System.Int32</DataType>
+          <DefaultLabel>ComponentType</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="ComponentTypeName">
+          <FieldName>ComponentTypeName</FieldName>
+          <DefaultLabel>子项类型</DefaultLabel>
+          <SelectEnable>true</SelectEnable>
+          <ColumnDefault>true</ColumnDefault>
+          <SubFields />
+          <ReferenceFilterName>ComponentTypeName</ReferenceFilterName>
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="PurchaseQty">
+          <FieldName>PurchaseQty</FieldName>
+          <DataType>System.Decimal</DataType>
+          <DefaultLabel>PurchaseQty</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="PurchaseUOM">
+          <FieldName>PurchaseUOM</FieldName>
+          <DataType>System.Int64</DataType>
+          <DefaultLabel>PurchaseUOM</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+        <Field name="PurchaseUOMName">
+          <FieldName>PurchaseUOMName</FieldName>
+          <DefaultLabel>PurchaseUOMName</DefaultLabel>
+          <SubFields />
+          <BreakColumnByDisplayField>false</BreakColumnByDisplayField>
+        </Field>
+      </Fields>
+      <Command>
+        <CommandType>StoredProcedure</CommandType>
+        <CommandText>ProcedureName=PROC_HYBOM_Cost;Org=Contexts!OrgID.Value&amp;ID=Parameters!ID.ToString()&amp;Qty=Parameters!Qty.Value&amp;IsPurchase=Parameters!IsPurchase.Value&amp;IsReplace=Parameters!IsReplace.Value&amp;IsConsiderLoss=Parameters!IsConsiderLoss.Value&amp;IsCharge=Parameters!IsCharge.Value</CommandText>
+        <Identity />
+        <Parameters>
+          <QueryParameter name="@Global_Parameter">
+            <Value>传输全部报表条件...</Value>
+          </QueryParameter>
+        </Parameters>
+        <Relations />
+      </Command>
+      <Filters />
+      <Sorts />
+    </DataQuery>
+  </ReportDataQuerys>
+  <Parameters>
+    <FilterDefine>
+      <ID>0</ID>
+      <Name>ID</Name>
+      <Label>BOM母项</Label>
+      <LabelMultiLang />
+      <Reference>
+        <Type>reference</Type>
+        <ReferenceObject>
+          <ReturnValueType />
+          <ReferenceID>7a5a98b0-298e-40bd-a400-8ceb0dbe6064</ReferenceID>
+          <KeyField>ID</KeyField>
+          <ValueField>ItemMaster_Code</ValueField>
+          <TextField>ItemMaster_Name</TextField>
+          <ReturnValueField>ID</ReturnValueField>
+          <RefHeight>408</RefHeight>
+          <RefWidth>580</RefWidth>
+          <RefCondCollection>
+            <RefCondition>
+              <ParameterName />
+              <ParameterValue />
+              <IsFixed>false</IsFixed>
+              <CustomInParams />
+              <IsContext>false</IsContext>
+            </RefCondition>
+          </RefCondCollection>
+          <IsNeedValidate>true</IsNeedValidate>
+          <IsAutoComplete>false</IsAutoComplete>
+        </ReferenceObject>
+        <EnumRestrictList />
+        <EntityClassId>d7a43975-7b55-4181-bb00-055c7910746e</EntityClassId>
+        <IsShowQueryCase>false</IsShowQueryCase>
+      </Reference>
+      <OperatorList />
+      <SubFilters />
+      <Level>basic</Level>
+      <Fixed>true</Fixed>
+      <WeakRefEntityFullName />
+      <WeakRefAttribute />
+      <WeakRefEntityAlias />
+      <DescFieldContextValue />
+      <ItemAttribute />
+      <CustomItemAttribute />
+      <Group />
+      <IsRefView>false</IsRefView>
+      <EnumTypeCode />
+      <DefaultOperator>Equal</DefaultOperator>
+      <ValidationResult />
+      <IsUserDefine>false</IsUserDefine>
+      <ContextValueList />
+    </FilterDefine>
+    <FilterDefine>
+      <ID>1</ID>
+      <Name>Qty</Name>
+      <Label>成品数量</Label>
+      <LabelMultiLang />
+      <Visible>false</Visible>
+      <DataType>Number</DataType>
+      <Reference>
+        <EnumeratorKeyPairs />
+        <EnumRestrictList />
+        <IsShowQueryCase>false</IsShowQueryCase>
+      </Reference>
+      <OperatorList>
+        <enuOperatorListType>Equal</enuOperatorListType>
+      </OperatorList>
+      <SubFilters />
+      <Level>basic</Level>
+      <WeakRefEntityFullName />
+      <WeakRefAttribute />
+      <WeakRefEntityAlias />
+      <DescFieldContextValue />
+      <ItemAttribute />
+      <CustomItemAttribute />
+      <Group />
+      <IsRefView>false</IsRefView>
+      <EnumTypeCode />
+      <DefaultOperator>Equal</DefaultOperator>
+      <ValidationResult />
+      <IsUserDefine>false</IsUserDefine>
+      <ContextValueList />
+    </FilterDefine>
+    <FilterDefine>
+      <ID>2</ID>
+      <Name>IsPurchase</Name>
+      <Label>采购件展下阶</Label>
+      <LabelMultiLang />
+      <DataType>Boolean</DataType>
+      <Reference>
+        <Type>boolean</Type>
+        <EnumeratorKeyPairs />
+        <EnumRestrictList />
+        <IsShowQueryCase>false</IsShowQueryCase>
+      </Reference>
+      <OperatorList />
+      <SubFilters />
+      <WeakRefEntityFullName />
+      <WeakRefAttribute />
+      <WeakRefEntityAlias />
+      <DescFieldContextValue />
+      <ItemAttribute />
+      <CustomItemAttribute />
+      <Group />
+      <IsRefView>false</IsRefView>
+      <EnumTypeCode />
+      <DefaultOperator>Equal</DefaultOperator>
+      <ValidationResult />
+      <IsUserDefine>false</IsUserDefine>
+    </FilterDefine>
+    <FilterDefine>
+      <ID>3</ID>
+      <Name>IsReplace</Name>
+      <Label>显示替代</Label>
+      <LabelMultiLang />
+      <DataType>Boolean</DataType>
+      <Reference>
+        <Type>boolean</Type>
+        <EnumeratorKeyPairs />
+        <EnumRestrictList />
+        <IsShowQueryCase>false</IsShowQueryCase>
+      </Reference>
+      <OperatorList>
+        <enuOperatorListType>Equal</enuOperatorListType>
+      </OperatorList>
+      <SubFilters />
+      <WeakRefEntityFullName />
+      <WeakRefAttribute />
+      <WeakRefEntityAlias />
+      <DescFieldContextValue />
+      <ItemAttribute />
+      <CustomItemAttribute />
+      <Group />
+      <IsRefView>false</IsRefView>
+      <EnumTypeCode />
+      <DefaultOperator>Equal</DefaultOperator>
+      <ValidationResult />
+      <IsUserDefine>false</IsUserDefine>
+    </FilterDefine>
+    <FilterDefine>
+      <ID>4</ID>
+      <Name>IsConsiderLoss</Name>
+      <Label>考虑损耗</Label>
+      <LabelMultiLang />
+      <DataType>Boolean</DataType>
+      <Reference>
+        <Type>boolean</Type>
+        <EnumeratorKeyPairs />
+        <EnumRestrictList />
+        <IsShowQueryCase>false</IsShowQueryCase>
+      </Reference>
+      <OperatorList>
+        <enuOperatorListType>Equal</enuOperatorListType>
+      </OperatorList>
+      <SubFilters />
+      <WeakRefEntityFullName />
+      <WeakRefAttribute />
+      <WeakRefEntityAlias />
+      <DescFieldContextValue />
+      <ItemAttribute />
+      <CustomItemAttribute />
+      <Group />
+      <IsRefView>false</IsRefView>
+      <EnumTypeCode />
+      <DefaultOperator>Equal</DefaultOperator>
+      <ValidationResult />
+      <IsUserDefine>false</IsUserDefine>
+    </FilterDefine>
+    <FilterDefine>
+      <ID>5</ID>
+      <Name>IsCharge</Name>
+      <Label>计算成本</Label>
+      <LabelMultiLang />
+      <DataType>Boolean</DataType>
+      <Reference>
+        <Type>boolean</Type>
+        <EnumeratorKeyPairs />
+        <EnumRestrictList />
+        <IsShowQueryCase>false</IsShowQueryCase>
+      </Reference>
+      <OperatorList />
+      <SubFilters />
+      <WeakRefEntityFullName />
+      <WeakRefAttribute />
+      <WeakRefEntityAlias />
+      <DescFieldContextValue />
+      <ItemAttribute />
+      <CustomItemAttribute />
+      <Group />
+      <IsRefView>false</IsRefView>
+      <EnumTypeCode />
+      <DefaultOperator>Equal</DefaultOperator>
+      <ValidationResult />
+      <IsUserDefine>false</IsUserDefine>
+    </FilterDefine>
+  </Parameters>
+  <EmbeddedImages />
+  <CodeModels />
+</Report>

@@ -1,0 +1,1 @@
+﻿<%@ServiceHost Factory="UFSoft.UBF.Service.IISHostFactory,UFSoft.UBF.Service" Language="C#" Debug="true" Service="FIDA.U9.Cust.HanYu.InterfaceLogBP.SubmitInterfaceLogBPStub,UFIDA.U9.Cust.HanYu.HanYuBP"%>

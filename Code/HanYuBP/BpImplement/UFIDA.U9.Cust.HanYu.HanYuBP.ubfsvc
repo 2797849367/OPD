@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <system.serviceModel>
+    <services>
+      
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceLogBP.CreatecInterfaceLogBPStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceLogBP.ICreatecInterfaceLogBP"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceLogBP.QueryInterfaceLogBPStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceLogBP.IQueryInterfaceLogBP"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceLogBP.SubmitDataBPStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceLogBP.ISubmitDataBP"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+   
+                 
+	<service name="UFIDA.U9.Cust.HanYu.InterfaceLogBP.SubmitInterfaceLogBPStub">
+        <endpoint contract="UFIDA.U9.Cust.HanYu.InterfaceLogBP.ISubmitInterfaceLogBP"
+                  binding="basicHttpBinding" TargetConfigPath="\Portal\Services;"/>
+       
+      
+	</service>
+ 
+    </services>
+</system.serviceModel>
+</configuration>

@@ -1,0 +1,163 @@
+{9CC14AC0-AD29-47f6-8711-C5047938016E}
+BaseFile|20
+UBF_MD_UIView|63|63
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIModel, IsMainView, IsExtendView, FilterOriginalOPath, FilterOrderBy, DataSource, Container, MappingID
+
+aspnet_parts|64|67
+ID, FormId, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, ClassName, Assembly, Path, URI
+
+UBF_MD_UIRComponent|68|70
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, IsMultiSelect, RefType, IsDefault, Path, URI, Classify, ForMultOrg
+
+UBF_MD_UIForm|71|71
+ID, UID, Container, UIComponent, Name, DataSource, IsMain, IsAuthority, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, ClassName, AssemblyName, URI, PublishDetail, Width, Height
+
+UBF_MD_UIRefParam|72|73
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIReferenceComponent, Container, DefaultValue, MDDataType, DataType
+
+UBF_MD_UIRefField|74|88
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIReference, Container, RefAttributeName, IsVisible, IsKey, IsEdit, IsName, Sequence, Length, IsParent
+
+UBF_MD_UIReference|89|91
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIReferenceComponent, Container, IsMain, RefEntityId, RefEntityName, Filter, RefType
+
+UBF_MD_UIFormParamter|92|94
+ID, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIForm, Container, Name, UIViewID, DataType, UIModelParameterName, IsConsumer, IsPersoner
+
+UBF_MD_UIEvent|95|104
+ID, Name, ActionName, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIControl, Container
+
+UBF_MD_UIROrderField|105|107
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIReference, Container, RefAttributeName, Direction, Sequence
+
+UBF_MD_UIModel|108|109
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIComponent
+
+UBF_MD_UIRefAssociation|110|109
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIReferenceComponent, Container, SourceRef, SourceField, TargetParameter
+
+UBF_MD_UIFormDetail|110|109
+ID,  Container, Content, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn
+
+UBF_MD_UIProperty|110|109
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIView, UIModel, Container, DataType, DefaultValue, IsNullable, IsReadOnly
+
+UBF_MD_EntityReference|110|112
+MD_Template_ID, MD_Class_ID
+
+UBF_MD_UIComponent|113|113
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, AssemblyName
+
+UBF_MD_UILink|114|113
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIModel, ParentView, ParentField, ParentCardinality, ChildView, ChildField, ChildCardinality, Association, Container
+
+UBF_MD_UIControl|114|125
+ID, UID, Name, Container, UIForm, ControlType, ParentControl, IsBinding, UIView, UIField, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, RefType, Visible
+
+UBF_MD_UIField|126|144
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIView, ToolTips, DataType, DefaultValue, GroupName, IsReadOnly, IsBinding, Container, MappingID
+
+UBF_MD_UIAction|145|163
+ID, UID, Name, CreatedBy, CreatedOn, ModifiedBy, ModifiedOn, UIModel, Container, GroupName
+
+@SNIndex+2	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	ItemCodeStructureView	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	1	0			b0414a9e-90bb-4de7-8950-efd64aad2c73	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	
+@SNIndex+41	c53d073c-5d92-492f-a973-65f6f7e2c77b	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	UFIDA.U9.Cust.HanYu.HanYuUI.ItemCodeStructureUIModel.ItemCodeStructureUIFormWebPart	UFIDA.U9.Cust.HanYu.HanYuUI.WebPart	UFIDA\U9\Cust\HanYu\HanYuUI	.UI_弹出Form_1列WebPart
+@SNIndex+77	b0284cfe-cd22-4d0e-9892-2f7f040904d5	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	ItemCodeStructureRef.ItemCodeStructureRefWebPart	UFIDA.U9.Cust.HanYu.HanYuUI.WebPart	UFIDA\U9\Cust\HanYu\HanYuUI	UFIDA.U9.Cust.HanYu.HanYuUI.ItemCodeStructureRef
+@SNIndex+86	bf8005ab-e125-4cfa-8c76-e5574d621a99	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	StructureValueRef.StructureValueRefWebPart	UFIDA.U9.Cust.HanYu.HanYuUI.WebPart	UFIDA\U9\Cust\HanYu\HanYuUI	UFIDA.U9.Cust.HanYu.HanYuUI.StructureValueRef
+@SNIndex+94	3ead7010-dedc-43f9-b2f5-56f1c580417b	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	SmallCategoryRef.SmallCategoryRefWebPart	UFIDA.U9.Cust.HanYu.HanYuUI.WebPart	UFIDA\U9\Cust\HanYu\HanYuUI	UFIDA.U9.Cust.HanYu.HanYuUI.SmallCategoryRef
+@SNIndex+77	b0284cfe-cd22-4d0e-9892-2f7f040904d5	ItemCodeStructureRef	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	0	List	0	ItemCodeStructureRef.ubfref	UFIDA.U9.Cust.HanYu.HanYuUI.ItemCodeStructureRef		0
+@SNIndex+86	bf8005ab-e125-4cfa-8c76-e5574d621a99	StructureValueRef	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	0	List	0	StructureValueRef.ubfref	UFIDA.U9.Cust.HanYu.HanYuUI.StructureValueRef		0
+@SNIndex+94	3ead7010-dedc-43f9-b2f5-56f1c580417b	SmallCategoryRef	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	0	List	0	SmallCategoryRef.ubfref	UFIDA.U9.Cust.HanYu.HanYuUI.SmallCategoryRef		0
+@SNIndex+41	c53d073c-5d92-492f-a973-65f6f7e2c77b	92db8600-5890-4b15-b371-6547afd0d076	@SNIndex+0	ItemCodeStructureUIForm	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	1	1	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	UFIDA.U9.Cust.HanYu.HanYuUI.ItemCodeStructureUIModel.ItemCodeStructureUIFormWebPart	UFIDA.U9.Cust.HanYu.HanYuUI.WebPart	.UI_弹出Form_1列WebPart	0	315	275
+@SNIndex+85	131df9fe-ae73-4d7b-8b28-f0412641dab9	Property	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+77	b0284cfe-cd22-4d0e-9892-2f7f040904d5			String
+@SNIndex+102	1f2588de-e5e0-4b88-a681-5ec43aa27014	Property	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+94	3ead7010-dedc-43f9-b2f5-56f1c580417b			String
+@SNIndex+80	528498af-fdef-4c50-8fe3-5007d6356e23	ID	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+78	fa682c3b-5cbe-4ec8-a5c1-7363c237762e	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:ID	0	1	0	0	0	80	0
+@SNIndex+81	6b1d1ff7-7cac-4b46-8f33-c3d2589c0355	Code	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+78	fa682c3b-5cbe-4ec8-a5c1-7363c237762e	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Code	1	0	1	0	0	100	0
+@SNIndex+82	52226f3f-09ed-4061-a709-8c31c47d421a	Name	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+78	fa682c3b-5cbe-4ec8-a5c1-7363c237762e	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Name	1	0	0	1	0	200	0
+@SNIndex+83	aa0ecc68-d209-4b49-b51d-21a1fe82c109	ShortName	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+78	fa682c3b-5cbe-4ec8-a5c1-7363c237762e	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:ShortName	1	0	0	0	0	100	0
+@SNIndex+84	51805401-4d7d-4a21-8a37-6def469aeae8	Description	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+78	fa682c3b-5cbe-4ec8-a5c1-7363c237762e	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Description	1	0	0	0	0	140	0
+@SNIndex+89	f90f077f-16fb-4b2c-b0c2-81be41039180	ID	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+87	9a398954-070f-4b2a-88bf-efaccbbd2beb	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:ID	0	1	0	0	0	80	0
+@SNIndex+90	83544268-6229-4dd6-8035-757bd9661061	Code	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+87	9a398954-070f-4b2a-88bf-efaccbbd2beb	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Code	1	0	1	0	0	180	0
+@SNIndex+91	9bb17cb6-53be-4c06-9a6b-7923f8e60104	Name	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+87	9a398954-070f-4b2a-88bf-efaccbbd2beb	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Name	1	0	0	1	0	200	0
+@SNIndex+92	6f156973-5722-4f7a-b87b-005281c7741a	ShortName	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+87	9a398954-070f-4b2a-88bf-efaccbbd2beb	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:ShortName	1	0	0	0	0	80	0
+@SNIndex+93	d0174115-2f2f-422d-afaa-bce7bce13436	Description	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+87	9a398954-070f-4b2a-88bf-efaccbbd2beb	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Description	1	0	0	0	0	80	0
+@SNIndex+97	27703bf6-5236-4a32-b6f5-a23d439ef196	ID	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+95	beba1fc3-5e86-49e6-885a-e258d2c5f799	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:ID	0	1	0	0	0	80	0
+@SNIndex+98	87a78232-f36f-4ed6-8241-4215394afdcd	Code	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+95	beba1fc3-5e86-49e6-885a-e258d2c5f799	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Code	1	0	1	0	0	160	0
+@SNIndex+99	c5587479-63d1-4a36-bd2d-42ae11ffe0f0	Name	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+95	beba1fc3-5e86-49e6-885a-e258d2c5f799	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Name	1	0	0	1	0	180	0
+@SNIndex+100	92fee0b4-94f0-42c0-a21a-f7086717c5ab	ShortName	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+95	beba1fc3-5e86-49e6-885a-e258d2c5f799	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:ShortName	1	0	0	0	0	80	0
+@SNIndex+101	fe5ea8ed-c291-4672-9b0b-ffaacc0e0aaf	Description	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+95	beba1fc3-5e86-49e6-885a-e258d2c5f799	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Description	1	0	0	0	0	80	0
+@SNIndex+78	fa682c3b-5cbe-4ec8-a5c1-7363c237762e	cRef	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+77	b0284cfe-cd22-4d0e-9892-2f7f040904d5	0	f52b36dc-e642-4513-a0e6-8bddd4f9e7fc	UFIDA.U9.Base.FlexField.ValueSet.DefineValue	Effective.IsEffective=1 and Effective.EffectiveDate <= "#Context.DateTime#" and Effective.DisableDate >= "#Context.DateTime#"and UFIDA::U9::Base::FlexField::ValueSet::DefineValue.ValueSetDef.Code="W008"  and UFIDA::U9::Base::FlexField::ValueSet::DefineValue.ShortName=@Property	List
+@SNIndex+87	9a398954-070f-4b2a-88bf-efaccbbd2beb	cRef	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+86	bf8005ab-e125-4cfa-8c76-e5574d621a99	0	f52b36dc-e642-4513-a0e6-8bddd4f9e7fc	UFIDA.U9.Base.FlexField.ValueSet.DefineValue	Effective.IsEffective=1 and Effective.EffectiveDate <= "#Context.DateTime#" and Effective.DisableDate >= "#Context.DateTime#"and UFIDA::U9::Base::FlexField::ValueSet::DefineValue.ValueSetDef.Code="W007"	List
+@SNIndex+95	beba1fc3-5e86-49e6-885a-e258d2c5f799	cRef	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+94	3ead7010-dedc-43f9-b2f5-56f1c580417b	0	f52b36dc-e642-4513-a0e6-8bddd4f9e7fc	UFIDA.U9.Base.FlexField.ValueSet.DefineValue	Effective.IsEffective=1 and Effective.EffectiveDate <= "#Context.DateTime#" and Effective.DisableDate >= "#Context.DateTime#" and UFIDA::U9::Base::FlexField::ValueSet::DefineValue.ValueSetDef.Code="W009"  and UFIDA::U9::Base::FlexField::ValueSet::DefineValue.ShortName=@Property 	List
+@SNIndex+42	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+41	c53d073c-5d92-492f-a973-65f6f7e2c77b	@LargeDefineCode	ItemCodeStructureView	String	@LargeDefineCode	1	0
+@SNIndex+43	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+41	c53d073c-5d92-492f-a973-65f6f7e2c77b	@MiddleDefineCode	ItemCodeStructureView	String	@MiddleDefineCode	1	0
+@SNIndex+44	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+41	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SmallDefineCode	ItemCodeStructureView	String	@SmallDefineCode	1	0
+@SNIndex+58	TextChanged		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+48	3ca7af7b-fd05-49b7-9038-a8fd1ab4dc0f
+@SNIndex+60	BtnClick		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+48	3ca7af7b-fd05-49b7-9038-a8fd1ab4dc0f
+@SNIndex+62	TextChanged		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+49	80d62c9d-5b60-433d-be30-59bc3ae2e4ff
+@SNIndex+64	BtnClick		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+49	80d62c9d-5b60-433d-be30-59bc3ae2e4ff
+@SNIndex+66	TextChanged		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+50	2cbb9486-a55f-49bd-a191-6c5e33d43230
+@SNIndex+68	BtnClick		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+50	2cbb9486-a55f-49bd-a191-6c5e33d43230
+@SNIndex+70	TextChanged		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+56	19ad6614-4340-4299-be95-8750c9334e99
+@SNIndex+72	Click	OnClose	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+45	1f124504-46f3-442a-9a41-77e3b0788983
+@SNIndex+74	Click	OnOk	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+46	e6fe8fd8-866d-4d3f-bdc1-b57346a4d02c
+@SNIndex+76	Click		Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	@SNIndex+47	90735a81-1650-4652-8f94-4074fb1acf67
+@SNIndex+79	50b02142-fd29-47aa-82cb-80571a6be352	ValueSetDef_Code	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+78	fa682c3b-5cbe-4ec8-a5c1-7363c237762e	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:ValueSetDef.Code	ASC	0
+@SNIndex+88	47937dda-b6a7-4937-84bf-c8602e9429d8	Code	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+87	9a398954-070f-4b2a-88bf-efaccbbd2beb	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Code	ASC	0
+@SNIndex+96	bea70424-8b75-426b-8f47-5685205d6658	Code	Administrator	2024-05-20T13:46:57		2024-05-20T13:46:57	@SNIndex+95	beba1fc3-5e86-49e6-885a-e258d2c5f799	UFIDA.U9.Base.FlexField.ValueSet.DefineValue:Code	ASC	0
+@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	ItemCodeStructureUIModel	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+0
+@SNIndex+103	b715d88d-635e-459d-9d40-df4f59d7f18a	InterfaceLogUIModel	Administrator	2024-05-20T13:46:58	Administrator	2024-05-20T13:47:32	@SNIndex+0
+b0284cfe-cd22-4d0e-9892-2f7f040904d5	f52b36dc-e642-4513-a0e6-8bddd4f9e7fc
+bf8005ab-e125-4cfa-8c76-e5574d621a99	f52b36dc-e642-4513-a0e6-8bddd4f9e7fc
+3ead7010-dedc-43f9-b2f5-56f1c580417b	f52b36dc-e642-4513-a0e6-8bddd4f9e7fc
+@SNIndex+0	92db8600-5890-4b15-b371-6547afd0d076	HanYuUI	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	UFIDA.U9.Cust.HanYu.HanYuUI
+@SNIndex+45	1f124504-46f3-442a-9a41-77e3b0788983	BtnClose	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	Button		0			Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		1
+@SNIndex+46	e6fe8fd8-866d-4d3f-bdc1-b57346a4d02c	BtnOk	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	Button		0			Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		1
+@SNIndex+47	90735a81-1650-4652-8f94-4074fb1acf67	BtnClear	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	Button		0			Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		1
+@SNIndex+48	3ca7af7b-fd05-49b7-9038-a8fd1ab4dc0f	LargeCategory80	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	Reference		1	ItemCodeStructureView	LargeCategory	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	bf8005ab-e125-4cfa-8c76-e5574d621a99	1
+@SNIndex+49	80d62c9d-5b60-433d-be30-59bc3ae2e4ff	MiddleCategory137	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	Reference		1	ItemCodeStructureView	MiddleCategory	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	b0284cfe-cd22-4d0e-9892-2f7f040904d5	1
+@SNIndex+50	2cbb9486-a55f-49bd-a191-6c5e33d43230	SmallCategory104	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	Reference		1	ItemCodeStructureView	SmallCategory	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32	3ead7010-dedc-43f9-b2f5-56f1c580417b	1
+@SNIndex+51	e5108432-3cdf-4f56-90de-74e1031739b6	LargeDefineCode140	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	TextBox		1	ItemCodeStructureView	LargeDefineCode	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		0
+@SNIndex+52	7d8ebf04-2b64-414a-bf63-338d7e46098d	MiddleDefineCode134	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	TextBox		1	ItemCodeStructureView	MiddleDefineCode	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		0
+@SNIndex+53	06bd01e6-a1fd-40b8-9074-7d0a00cdb5c6	SmallDefineCode120	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	TextBox		1	ItemCodeStructureView	SmallDefineCode	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		0
+@SNIndex+54	f4bc7d05-4090-472d-b03a-c8e876d9cc25	ID89	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	NumberControl		1	ItemCodeStructureView	ID	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		0
+@SNIndex+55	f425e9de-d7cf-4b0f-86cb-d6e49494a6a0	SysVersion137	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	NumberControl		1	ItemCodeStructureView	SysVersion	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		0
+@SNIndex+56	19ad6614-4340-4299-be95-8750c9334e99	PipelinedCode122	c53d073c-5d92-492f-a973-65f6f7e2c77b	@SNIndex+41	NumberControl		1	ItemCodeStructureView	PipelinedCode	Administrator	2024-05-20T13:47:32	Administrator	2024-05-20T13:47:32		1
+@SNIndex+3	b856d853-04af-46e1-becf-e454b26ee1d8	ID	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Key.ID	ba391065-6c27-4c82-acc8-b52b1c93a910		Key	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+4	cc0be008-7898-42b6-adfd-dc13502b2a4f	CreatedOn	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Sys.CreatedOn	3834a958-120f-4ac9-8d60-1a7be6d3f12f		Sys	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+5	5c756106-d24f-44ee-8e81-08688aee3289	CreatedBy	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Sys.CreatedBy	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Sys	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+6	d101468d-a670-444d-ba78-ceaaa248e533	ModifiedOn	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Sys.ModifiedOn	3834a958-120f-4ac9-8d60-1a7be6d3f12f		Sys	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+7	020d9223-ab24-4433-aba3-868aa5fa8709	ModifiedBy	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Sys.ModifiedBy	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Sys	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+8	a618b1cb-dfb0-4b09-98a2-93006311380f	SysVersion	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Sys.SysVersion	ba391065-6c27-4c82-acc8-b52b1c93a910		Sys	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+9	e9f09def-2e9f-4434-9a8b-e419d47b3f35	LargeDefineCode	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.大分类值集编号	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+10	de2c8908-3b4d-4c80-b740-1998ae5cbc55	LargeCategory	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品大分类	ba391065-6c27-4c82-acc8-b52b1c93a910		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+11	3e846479-d29f-441d-bac5-749b637db920	LargeCategoryCode	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品大分类编号	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+12	d3b7d4e7-86df-4222-8102-97191fff609c	LargeCategoryName	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品大分类名称	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+13	9441840f-6d0b-42cc-9429-b2165d34bf05	MiddleDefineCode	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.中分类值集编号	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+14	368c60bb-a239-4081-acb5-7a843142072a	MiddleCategory	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品中分类	ba391065-6c27-4c82-acc8-b52b1c93a910		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+15	647fdb70-14b6-405a-9596-116a2a0e454c	MiddleCategoryCode	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品中分类编号	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+16	6a88e540-cf7c-45d8-abc3-3063d6e32a0d	MiddleCategoryName	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品中分类名称	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+17	95678d65-2ac9-45a6-9d40-1c30753b970b	SmallDefineCode	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.小分类值集编号	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+18	1cc49841-74f2-490a-ada4-b1090fa36de9	SmallCategory	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品小分类	ba391065-6c27-4c82-acc8-b52b1c93a910		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+19	fafd8a3e-c364-42a9-9f13-2d332a75f938	SmallCategoryCode	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品小分类编号	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+20	63cb16d8-26b5-4c14-be73-df9149a7b893	SmallCategoryName	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.料品小分类名称	3d174255-fd12-47f7-8844-3b5e4fae9e8c		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+21	024f954d-baef-45a3-a82f-b259e9fd835d	PipelinedCode	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+2	Misc.流水码	ba391065-6c27-4c82-acc8-b52b1c93a910		Misc	0	0	b4fa9bb6-0bcf-4e54-9361-46ac2577ef10	
+@SNIndex+22	865fcd8d-0dfa-408a-b41b-807e61efa956	SaveClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+23	2716063a-0b21-453d-af00-55191bb194b7	CancelClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+24	a6f46966-5220-46ac-a394-a2ec82092f66	NewClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+25	9e3ee031-e950-4ef8-b976-7adc58e6a4e8	DeleteClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+26	a008edc0-b6a5-467d-ab38-dc3f564f31b5	CopyClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+27	4e7365d3-d368-48fb-a5e1-4e825b8131f7	SubmitClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+28	6b1a00fe-2cfa-4216-8d83-54f86ba590af	ApproveClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+29	36fe8fd3-54bc-4e52-94b4-0c2c6bcf3df4	FindClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+30	66892ecc-9eba-4613-8faf-bec2409ae517	ListClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+31	511d278d-39fc-4d75-8186-9e2f8714c46a	FirstPage	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+32	a26780bf-49cc-49da-9d0f-3af10dc1985c	PrevPage	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+33	67bae284-968e-4ec3-abb5-389d83affe56	NextPage	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+34	8da7d248-0768-4616-b0df-383416e9fa5d	LastPage	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+35	df969e66-6c3a-4b16-b5f6-4650b617336d	AttachmentClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+36	860159cb-51b7-414e-a4ee-4dbfc357b5d4	FlowClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+37	b1ba64c1-4f80-49fc-8ea1-31200407f85c	OutputClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+38	1924b7be-4a22-4e28-875a-bd9c5d824671	PrintClick	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+39	e142b85c-f6a3-4838-b716-b00ab0652c75	OnOk	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc
+@SNIndex+40	f0b9f0b5-4966-4da3-bde5-3ba3cee9a7cc	OnClose	Administrator	2024-05-20T13:46:57	Administrator	2024-05-20T13:47:32	@SNIndex+1	a5ed909d-da1c-49b6-90bb-fd9d48392c8b	Misc

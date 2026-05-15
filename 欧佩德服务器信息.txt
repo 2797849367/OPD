@@ -1,0 +1,69 @@
+1、u9TestServer
+10.1.69.237
+administrator
+P1ht111
+数据库
+sa
+P1ht111
+远程TODESK：
+ToDesk:
+设备代码:478 726 771
+密码：P1ht111
+
+2、应用服务器 10.1.69.238
+administrator
+P1ht111
+
+3、数据库服务器 10.1.69.239
+administrator
+P1ht111
+
+正式环境
+sa
+U2ff222
+
+admin
+adminOpd654321
+
+
+汉宇许可服务器     192.168.0.11  administrator  U9lic2021.lic
+汉宇应用服务器     192.168.0.13  administrator  U9app2021>app
+汉宇数据库服务器  192.168.0.15  administrator  U9data2021,data
+汉宇数据库sa账号对应的密码：hy2022.U9DB
+
+http://120.238.67.51:887/U9/mvc/main/index
+
+
+
+物料同步到OA：
+10.1.13.240:9998/opd/u9/oa/sync/material/createOrUpdate
+物料分类同步到OA：
+10.1.13.240:9998/opd/u9/oa/sync/materialCategory/createOrUpdate
+生产订单(MO)新增/修改同步到OA：
+10.1.13.240:9998/opd/u9/oa/sync/moBom/createOrUpdate
+新增、修改仓库信息同步OA：
+10.1.13.240:9998/opd/u9/oa/sync/warehouse/createOrUpdate
+客户档案接口地址： 
+[erpApi]/u9/oa/sync/customer/createOrUpdate
+10.1.13.240:9001/opd/u9/oa/sync/customer/createOrUpdate
+
+新增ERP采购单同步OA接口：
+10.1.13.240:9799/opd/u9/oa/purchaseOrder/create
+[erpApi]/u9/oa/purchaseOrder/create
+ERP采购单变更同步OA接口：
+10.1.13.240:9799/opd/u9/oa/purchaseOrder/change
+[erpApi]/oa/purchaseOrder/change
+ERP创建销售订单同步到OA接口：
+10.1.13.240:9799/opd/u9/oa/salesOrder/create
+[erpApi]/u9/oa/salesOrder/create
+ERP销售订单变更单同步到OA接口：
+10.1.13.240:9799/opd/u9/oa/salesOrder/change
+[erpApi]/u9/oa/salesOrder/change
+ERP销售订单价格调整单同步到OA：
+10.1.13.240:9799/opd/u9/oa/salesOrder/priceChange
+[erpApi]/u9/oa/salesOrder/priceChange
+供应商档案信息同步到OA：
+10.1.13.240:9799/opd/u9/oa/sync/supplier/createOrUpdate 
+[erpApi]/u9/oa/sync/supplier/createOrUpdate
+测试环境的接口地址
+

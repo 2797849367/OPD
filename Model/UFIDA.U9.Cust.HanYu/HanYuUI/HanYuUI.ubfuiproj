@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project id="92db8600-5890-4b15-b371-6547afd0d076" name="HanYuUI" displayName="HanYuUI" description="" help="" type="UI" assemblyName="UFIDA.U9.Cust.HanYu.HanYuUI" mapProject="" resourceName="" projectVersion="Normal">
+  <Imports>
+    <Import id="0b8cf5f1-5161-423a-b10e-5d1c2a02230c" name="BaseBE" displayName="BaseBE" description="" help="" componentid="2402fd32-810a-4130-811d-f1e6183a5a26" path="D:\yonyou\UBFV60\U9.VOB.Product.Metadata\UBF\UFIDA.U9.Base.BaseBE.MetaData.dll" type="BE" isRuntime="True" />
+    <Import id="16184a09-8e8c-403a-9a8c-c4d298ee911a" name="DescFlexSegValueSetValueUI" displayName="DescFlexSegValueSetValueUI" description="" help="" componentid="400d642a-32e5-4fe9-aca0-fc59f059c419" path="D:\yonyou\UBFV60\U9.VOB.Product.Metadata\UI\UFIDA.U9.Base.FlexField.DescFlexField.DescFlexSegValueSetValueUI.MetaData.dll" type="UI" isRuntime="True" />
+  </Imports>
+  <SourceControl />
+  <ItemGroup>
+    <Item id="b4e8b2e4-f5cc-4e5c-9db4-2cf4487e481e" name="ItemCodeStructureUIModel.ubfuim" displayName="ItemCodeStructureUIModel.ubfuim" description="" help="" include="ItemCodeStructureUIModel.ubfuim" type="" />
+    <Item id="f3645ec4-a34f-44a6-ac83-f274bf3cd726" name="ItemCodeStructureUIForm.ubfform" displayName="ItemCodeStructureUIForm.ubfform" description="" help="" include="ItemCodeStructureUIForm.ubfform" type="" />
+    <Item id="777b121c-b103-42c9-8974-b2c7ea8cc969" name="ItemCodeStructureRef.ubfref" displayName="ItemCodeStructureRef.ubfref" description="" help="" include="ItemCodeStructureRef.ubfref" type="" />
+    <Item id="84a5bc8f-cf7c-4201-af16-4235be529f45" name="StructureValueRef.ubfref" displayName="StructureValueRef.ubfref" description="" help="" include="StructureValueRef.ubfref" type="" />
+    <Item id="051c8adc-b8cc-4149-8eb5-705d9548d8d0" name="SmallCategoryRef.ubfref" displayName="SmallCategoryRef.ubfref" description="" help="" include="SmallCategoryRef.ubfref" type="" />
+    <Item id="d1b5e47a-df1c-4963-bdad-21df8098f5eb" name="InterfaceLogUIModel.ubfuim" displayName="InterfaceLogUIModel.ubfuim" description="" help="" include="InterfaceLogUIModel.ubfuim" type="" />
+  </ItemGroup>
+</Project>

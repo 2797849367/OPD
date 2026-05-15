@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UserDefineRptMenu>
+  <RptMenu AllocSerials="false">
+    <ID>1002207261950005</ID>
+    <CreatedOn>2022-07-26 16:18:52</CreatedOn>
+    <CreatedBy>
+    </CreatedBy>
+    <SysVersion>0</SysVersion>
+    <Parent>0</Parent>
+    <Sequence>7</Sequence>
+    <Name>客开报表</Name>
+    <ShortName>客开报表</ShortName>
+    <Code>UFSoft.UBF.Report.PersonalMenus!a5519a8b-dfa4-4573-9082-99817151aa0a</Code>
+    <PageParameter>
+    </PageParameter>
+    <URI>
+    </URI>
+    <Application>3021</Application>
+  </RptMenu>
+  <RptMenu AllocSerials="false">
+    <ID>1002209256060514</ID>
+    <CreatedOn>2022-08-11 20:58:07</CreatedOn>
+    <CreatedBy>
+    </CreatedBy>
+    <SysVersion>1</SysVersion>
+    <Parent>1002207261950005</Parent>
+    <Sequence>1</Sequence>
+    <Name>BOM多阶标准成本表</Name>
+    <ShortName>BOM多阶标准成本表</ShortName>
+    <Code>UFSoft.UBF.Report.PersonalMenus!a22d4d82-dfbf-40da-b245-f2879ae98140</Code>
+    <PageParameter>ReportContent=c536df34-9925-4b54-bd56-eddfbf249fe4&amp;ReportDisplayName=BOM多阶标准成本表</PageParameter>
+    <URI>UFIDA.UBF.Process.Report.IndividualRpt</URI>
+    <Application>3021</Application>
+  </RptMenu>
+</UserDefineRptMenu>

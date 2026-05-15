@@ -1,0 +1,1 @@
+﻿<%@ServiceHost Factory="UFSoft.UBF.Service.IISHostFactory,UFSoft.UBF.Service" Language="C#" Debug="true" Service="UFIDA.U9.C.HY.MOsSetAnalyzeSV.MOsSetAnalyze1Stub,UFIDA.U9.C.HY.WebApiSV"%>

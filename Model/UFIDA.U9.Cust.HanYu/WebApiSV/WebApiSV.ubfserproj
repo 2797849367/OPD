@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project id="26342858-57bb-48c2-88e4-24f1670691d7" name="WebApiSV" displayName="WebApiSV" description="" help="" type="SV" assemblyName="UFIDA.U9.Cust.HanYu.WebApiSV" mapProject="" resourceName="" projectVersion="SV_REST">
+  <SourceControl />
+  <ItemGroup>
+    <Item id="c3ce7d0b-15fa-499d-9e73-da46a92165dd" name="CreateBaseSV.ubfsvr" displayName="CreateBaseSV.ubfsvr" description="" help="" include="CreateBaseSV.ubfsvr" type="BE" />
+    <Item id="365c2330-61eb-474d-bc7d-be08e52ee0fa" name="CreateDocSV.ubfsvr" displayName="CreateDocSV.ubfsvr" description="" help="" include="CreateDocSV.ubfsvr" type="BE" />
+    <Item id="e7c6d86f-2927-45f2-bb57-e70a65143d10" name="InterfaceSV.ubfsvr" displayName="InterfaceSV.ubfsvr" description="" help="" include="InterfaceSV.ubfsvr" type="BE" />
+  </ItemGroup>
+</Project>

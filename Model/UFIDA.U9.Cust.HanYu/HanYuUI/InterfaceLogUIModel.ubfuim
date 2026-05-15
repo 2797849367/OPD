@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UIModelComponent id="93fb44eb-e24e-4894-bd91-9d8604ae4171" name="O:\Project\HanYu\Model\UFIDA.U9.Cust.HanYu\HanYuUI\InterfaceLogUIModel" displayName="O:\Project\HanYu\Model\UFIDA.U9.Cust.HanYu\HanYuUI\InterfaceLogUIModel" description="" help="">
+  <UIModels>
+    <UIModel id="b715d88d-635e-459d-9d40-df4f59d7f18a" name="InterfaceLogUIModel" displayName="InterfaceLogUIModel" description="" help="" Namespace="InterfaceLogUIModel" QueryInfo="" UseType="ForNormal">
+      <UIModelInfos>
+        <UIModelInfo id="d620603c-9e85-4bad-a852-b1dbcec7f50e" name="InterfaceLogUIModel" displayName="InterfaceLogUIModel" description="" help="" FullName="InterfaceLogUIModel" DataTypeID="" MappingID="" MappingName="" IsMap="False" />
+      </UIModelInfos>
+    </UIModel>
+  </UIModels>
+</UIModelComponent>

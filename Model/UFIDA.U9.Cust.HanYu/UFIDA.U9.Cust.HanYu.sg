@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ServiceGroup>
+  <ServiceGroupInfo id="89aded74-eeec-47f9-a4eb-a9a29add9cb8" name="UFIDA.U9.Cust.HanYu" displayName="UFIDA.U9.Cust.HanYu" description="" help="" fullPath="D:\Project\OPD\Model\UFIDA.U9.Cust.HanYu\UFIDA.U9.Cust.HanYu.sg" applicationID="" />
+  <AssemblyGroup>
+    <Assembly ID="26342858-57bb-48c2-88e4-24f1670691d7" name="UFIDA.U9.Cust.HanYu.WebApiSV" type="SV" path="" />
+    <Assembly ID="92db8600-5890-4b15-b371-6547afd0d076" name="UFIDA.U9.Cust.HanYu.HanYuUI" type="UI" path="" />
+    <Assembly ID="714876e0-ed99-47ab-b458-468fa98356de" name="UFIDA.U9.Cust.HanYu.HanYuBP" type="SV" path="" />
+    <Assembly ID="3f5a1517-1538-4674-9ed3-bc3f5655609c" name="UFIDA.U9.Cust.HanYu.HanYuBE" type="BE" path="" />
+    <Assembly ID="d83b40cc-af6e-4010-adef-95bb3085db17" name="DispatchSV" type="SV" path="" />
+  </AssemblyGroup>
+</ServiceGroup>

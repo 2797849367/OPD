@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project id="d83b40cc-af6e-4010-adef-95bb3085db17" name="DispatchSV" displayName="DispatchSV" description="" help="" type="SV" assemblyName="DispatchSV" mapProject="" resourceName="" projectVersion="Normal">
+  <SourceControl />
+  <ItemGroup>
+    <Item id="24dc0b16-0bc7-4266-979b-6b8a00297b31" name="DispatchSV.ubfsvr" displayName="DispatchSV.ubfsvr" description="" help="" include="DispatchSV.ubfsvr" type="BE" />
+  </ItemGroup>
+</Project>

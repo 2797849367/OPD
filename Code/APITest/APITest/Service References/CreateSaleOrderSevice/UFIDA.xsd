@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://www.UFIDA.org" elementFormDefault="qualified" targetNamespace="http://www.UFIDA.org" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd2" namespace="UFSoft.UBF.Service" />
+  <xs:import schemaLocation="http://hua-pc.ufsoft.com.cn/U9/services/UFIDA.U9.Cust.Demo.SaleOrderDocSV.ICreateSaleOrder.svc?xsd=xsd3" namespace="http://www.UFIDA.org/EntityData" />
+  <xs:element name="Do">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="UFSoft.UBF.Service" minOccurs="0" name="context" nillable="true" type="q1:ISVContext" />
+        <xs:element xmlns:q2="http://www.UFIDA.org/EntityData" minOccurs="0" name="sOData" nillable="true" type="q2:ArrayOfUFIDA.U9.Cust.Demo.SaleeOrderDocBP.SODataDTOData" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://www.UFIDA.org/EntityData" minOccurs="0" name="DoResult" nillable="true" type="q3:UFIDA.U9.Cust.Demo.SaleOrderDocSV.ResultDTOData" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

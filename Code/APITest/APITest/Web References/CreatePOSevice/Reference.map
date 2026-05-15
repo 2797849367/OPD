@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DiscoveryClientResultsFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Results>
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.ContractReference" url="http://localhost/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc" filename="CreatePOSRVStub.wsdl" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd15" filename="UFIDA.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd4" filename="UFIDA0.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd11" filename="UFIDA1.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd14" filename="UFIDA2.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd7" filename="UFIDA3.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd6" filename="UFIDA4.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd10" filename="UFIDA5.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.ContractReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?wsdl=wsdl0" filename="UFIDA.wsdl" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd3" filename="UFIDA6.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd2" filename="UFIDA7.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd1" filename="UFIDA8.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd0" filename="UFIDA9.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd5" filename="UFIDA10.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd13" filename="UFIDA11.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd9" filename="UFIDA12.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd8" filename="UFIDA13.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd12" filename="UFIDA14.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://hua-pc.ufsoft.com.cn/U9/Services/UFIDA.U9.ISV.PO.ICreatePOSRV.svc?xsd=xsd16" filename="UFIDA15.xsd" />
+  </Results>
+</DiscoveryClientResultsFile>
